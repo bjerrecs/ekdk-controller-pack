@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "package-name": "ekdk-controller-pack",
+      "include-component-in-tag": false,
+      "exclude-paths": ["docs"]
+    }
+  }
+}

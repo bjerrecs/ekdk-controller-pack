@@ -1,0 +1,25 @@
+name: Release approach data
+on:
+  push:
+    tags: ['airac-*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm test
+      - name: Check that the tag matches the data
+        run: test "airac-$(jq -r .effective data/approaches.json)" = "$GITHUB_REF_NAME"
+      - name: Publish
+        working-directory: data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum approaches.json | cut -d ' ' -f1 > approaches.json.sha256
+          gh release create "$GITHUB_REF_NAME" --verify-tag --latest=false --title "Approach data $GITHUB_REF_NAME" approaches.json approaches.json.sha256

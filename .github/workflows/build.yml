@@ -1,0 +1,23 @@
+name: Build plugin
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./scripts/fetch-sdk.ps1
+      - run: cmake -S . -B build -A Win32
+      - run: cmake --build build --config Release -- -m
+      - run: ctest --test-dir build -C Release -j4 --output-on-failure --no-tests=error
+      - run: ./scripts/package.ps1
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-files
+          path: build/release-files/
+          if-no-files-found: error

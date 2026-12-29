@@ -1,6 +1,8 @@
 name: Checks
 on:
   pull_request:
+    # Release Please's own pull request only touches these; main was already checked.
+    paths-ignore: [version.txt, CHANGELOG.md, .release-please-manifest.json]
   push:
     branches: [main]
 permissions:

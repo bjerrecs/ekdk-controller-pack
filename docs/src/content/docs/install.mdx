@@ -1,0 +1,53 @@
+---
+title: Install and update
+description: Load one DLL in EuroScope. It downloads the plugin and asks before each update.
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+You install one file, the loader. It downloads the plugin itself and keeps it up to date. You need Windows 10 or later and EuroScope.
+
+## Install
+
+<Steps>
+
+1. **Download [EKDKReference.dll](https://github.com/bjerrecs/ekdk-controller-pack/releases/latest/download/EKDKReference.dll).** Your browser may warn about the file type; choose to keep it.
+
+2. **Unblock it.** Right-click the file, open **Properties**, tick **Unblock** if it is there, and select **OK**.
+
+3. **Put it in a folder of its own** that you can write to, for example `Documents\EuroScope\EKDK`. The plugin is stored next to it.
+
+4. **Load it in EuroScope.** Open **Other SET → Plug-ins → Load** and choose `EKDKReference.dll`.
+
+5. **Select OK** when it asks to download the plugin. `EKCH` then appears on your radar screen. If it does not, enter `.ekref`.
+
+</Steps>
+
+## Updates
+
+The loader looks for a new version each time EuroScope starts. If there is one, it asks:
+
+- **OK** downloads it and starts the new version.
+- **Cancel** keeps the version you have. It asks again next time.
+
+Every download is checked before it is used. If you are offline, or the download fails, the version you already have starts as usual.
+
+New approach data can be released between versions. It is downloaded without asking, because it only replaces chart data.
+
+Your settings and notes are kept in `%LOCALAPPDATA%\EKDKReference` and are never changed by an update.
+
+## Coming from version 1.2.0 or older
+
+Those versions look for updates in the wrong place. Close EuroScope, replace `EKDKReference.dll` with the new one, and start EuroScope again. You only need to do this once.
+
+## Without internet access
+
+Download `EKDKControllerPack-…-win32.zip` from the [latest release](https://github.com/bjerrecs/ekdk-controller-pack/releases/latest) and extract everything into the same folder. It includes the plugin itself.
+
+## Go back to an older version
+
+Close EuroScope and open the `versions` folder beside the loader. Delete the folder of the version you want to leave, then select **Cancel** when the loader offers it again.
+
+## Remove it
+
+Unload it in **Other SET → Plug-ins**, then delete the folder. Delete `%LOCALAPPDATA%\EKDKReference` too if you do not want to keep your notes.

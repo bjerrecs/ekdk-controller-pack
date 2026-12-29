@@ -1,0 +1,34 @@
+---
+title: EKDK Controller Pack
+description: Runways, approaches, wind and local procedures for Copenhagen FIR, inside EuroScope.
+template: splash
+hero:
+  tagline: Runways, approaches, wind and local procedures for Copenhagen FIR, inside EuroScope.
+  actions:
+    - text: Download the plugin
+      link: https://github.com/bjerrecs/ekdk-controller-pack/releases/latest/download/EKDKReference.dll
+      icon: download
+    - text: How to install
+      link: install/
+      variant: minimal
+      icon: right-arrow
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+
+The plugin starts as a single airport code on your radar screen. Click it to get the runways, then the approach, then the fix, altitude and frequency you were looking for. Everything else is optional.
+
+![The bar with runway 22L and its ILS chosen, the ground layout and wind rose below it, and the approach drawn on the scope](../../assets/overview.png)
+
+<CardGrid>
+  <LinkCard title="The bar" href="bar/" description="Airport, runway, approach type, fix, altitude and ILS frequency in one line." />
+  <LinkCard title="The expanded panel" href="panel/" description="Every runway at once in a fixed space, with the notes below." />
+  <LinkCard title="Approaches on the scope" href="scope/" description="IAFs, routes and the ILS drawn where they are." />
+  <LinkCard title="Wind rose" href="wind-rose/" description="METAR wind against the runway, with head and crosswind." />
+  <LinkCard title="Ground layout" href="ground/" description="A simplified taxiway layout attached to the bar." />
+  <LinkCard title="Procedures and notes" href="notes/" description="Local procedures for the runway in use, plus your own notes." />
+</CardGrid>
+
+Covers EKCH, EKBI, EKYT, EKAH, EKRK, EKSB, EKRN, EKSP, EKOD, EKEB and EKKA.
+
+**For VATSIM simulation only.** Not for real-world navigation.

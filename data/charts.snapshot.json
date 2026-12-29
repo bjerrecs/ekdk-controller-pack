@@ -1,0 +1,5806 @@
+{
+  "schema": 1,
+  "publisher": "NAVIAIR · AIP Denmark",
+  "url": "https://aim.naviair.dk/",
+  "retrieved": "2026-12-14T17:31:37.510Z",
+  "airports": {
+    "EKCH": [
+      {
+        "title": "01. EKCH Text",
+        "name": "EK_AD_2_EKCH_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sscceugmnul/EK_AD_2_EKCH_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKCH ADC",
+        "name": "EK_AD_2_EKCH_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/kf4mfwfarfg/EK_AD_2_EKCH_ADC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKCH APDC",
+        "name": "EK_AD_2_EKCH_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/j0f2ulc10he/EK_AD_2_EKCH_APDC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKCH APDC SOUTH",
+        "name": "EK_AD_2_EKCH_APDC_SOUTH_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qmk2xb3yk3i/EK_AD_2_EKCH_APDC_SOUTH_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKCH Area of Responsibility",
+        "name": "EK_AD_2_EKCH_AREA_OF_RESPONSIBILITY_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5rsi2mfzid1/EK_AD_2_EKCH_AREA_OF_RESPONSIBILITY_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKCH GMC - 1",
+        "name": "EK_AD_2_EKCH_GMC_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/oxf2g04gixk/EK_AD_2_EKCH_GMC_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKCH GMC - 2",
+        "name": "EK_AD_2_EKCH_GMC_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/e0vsizrtvrq/EK_AD_2_EKCH_GMC_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "08. EKCH GMC - 3",
+        "name": "EK_AD_2_EKCH_GMC_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jypmzrvpltr/EK_AD_2_EKCH_GMC_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "09. EKCH GMC - 4",
+        "name": "EK_AD_2_EKCH_GMC_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/geb0ilysyoi/EK_AD_2_EKCH_GMC_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "10. EKCH GMC - 5",
+        "name": "EK_AD_2_EKCH_GMC_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/btq2md4p2jf/EK_AD_2_EKCH_GMC_5_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "11. EKCH GMC - 6",
+        "name": "EK_AD_2_EKCH_GMC_6_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3jggldxtayi/EK_AD_2_EKCH_GMC_6_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "12. EKCH GMC - 7",
+        "name": "EK_AD_2_EKCH_GMC_7_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/1rdv5f52vwq/EK_AD_2_EKCH_GMC_7_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "13. EKCH GMC - 8",
+        "name": "EK_AD_2_EKCH_GMC_8_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5kg4ulgjepu/EK_AD_2_EKCH_GMC_8_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "14. EKCH AOC - A RWY 04L",
+        "name": "EK_AD_2_EKCH_AOC_A_04_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/psfjcguxoyv/EK_AD_2_EKCH_AOC_A_04_L_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "15. EKCH AOC - A RWY 04R",
+        "name": "EK_AD_2_EKCH_AOC_A_04_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/gg110s3mfqz/EK_AD_2_EKCH_AOC_A_04_R_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "16. EKCH AOC - A RWY 22L",
+        "name": "EK_AD_2_EKCH_AOC_A_22_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mn3o1ckuenw/EK_AD_2_EKCH_AOC_A_22_L_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "17. EKCH AOC - A RWY 22R",
+        "name": "EK_AD_2_EKCH_AOC_A_22_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/k33pdyz3sea/EK_AD_2_EKCH_AOC_A_22_R_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "18. EKCH AOC - A RWY 12",
+        "name": "EK_AD_2_EKCH_AOC_A_12_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wqdzjtfwozu/EK_AD_2_EKCH_AOC_A_12_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "19. EKCH AOC - A RWY 30",
+        "name": "EK_AD_2_EKCH_AOC_A_30_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qma3ufoiix0/EK_AD_2_EKCH_AOC_A_30_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "20. EKCH PATC 04L",
+        "name": "EK_AD_2_EKCH_PATC_04_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/x31kb0zqv1i/EK_AD_2_EKCH_PATC_04_L_en.pdf",
+        "effective": "2017-02-04T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "21. EKCH PATC 22L",
+        "name": "EK_AD_2_EKCH_PATC_22_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/chzpyztodl5/EK_AD_2_EKCH_PATC_22_L_en.pdf",
+        "effective": "2017-02-04T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "22. EKCH RNAV SID RWY 04 L - 1",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/kxor0t0qyz2/EK_AD_2_EKCH_RNAV_SID_04_L_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "23. EKCH RNAV SID RWY 04 L - 2",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ixklw2deka2/EK_AD_2_EKCH_RNAV_SID_04_L_2_en_A.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "24. EKCH RNAV SID RWY 04 L - 3",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_L_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/e0pt5a1t5dw/EK_AD_2_EKCH_RNAV_SID_04_L_3_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "25. EKCH RNAV SID RWY 04 L - 4",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_L_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dgxogxyalxn/EK_AD_2_EKCH_RNAV_SID_04_L_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "26. EKCH RNAV SID RWY 04 L - 5",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_L_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/2xhp5kzvxsd/EK_AD_2_EKCH_RNAV_SID_04_L_5_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "27. EKCH RNAV SID RWY 04 R - 1",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/gjetflrnxr4/EK_AD_2_EKCH_RNAV_SID_04_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "28. EKCH RNAV SID RWY 04 R - 2",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/pmcuwn4p4v5/EK_AD_2_EKCH_RNAV_SID_04_R_2_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "29. EKCH RNAV SID RWY 04 R - 3",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_R_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mmvm0aoaiat/EK_AD_2_EKCH_RNAV_SID_04_R_3_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "30. EKCH RNAV SID RWY 04 R - 4",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_R_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/4espdicmtcb/EK_AD_2_EKCH_RNAV_SID_04_R_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "31. EKCH RNAV SID RWY 04 R - 5",
+        "name": "EK_AD_2_EKCH_RNAV_SID_04_R_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ibbmym3pjyc/EK_AD_2_EKCH_RNAV_SID_04_R_5_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "32. EKCH RNAV SID RWY 22 L - 1",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/aucxbc1xxvu/EK_AD_2_EKCH_RNAV_SID_22_L_1_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "33. EKCH RNAV SID RWY 22 L - 2",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jl5hy3xb1rz/EK_AD_2_EKCH_RNAV_SID_22_L_2_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "34. EKCH RNAV SID RWY 22 L - 3",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_L_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/0rgdayfuesu/EK_AD_2_EKCH_RNAV_SID_22_L_3_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "35. EKCH RNAV SID RWY 22 L - 4",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_L_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/s4ndcfugjiu/EK_AD_2_EKCH_RNAV_SID_22_L_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "36. EKCH RNAV SID RWY 22 L - 5",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_L_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/e3dsa3nfxyt/EK_AD_2_EKCH_RNAV_SID_22_L_5_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "37. EKCH RNAV SID RWY 22 R - 1",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jh2mbeb0nma/EK_AD_2_EKCH_RNAV_SID_22_R_1_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "38. EKCH RNAV SID RWY 22 R - 2",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/grosyycw5p3/EK_AD_2_EKCH_RNAV_SID_22_R_2_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "39. EKCH RNAV SID RWY 22 R - 3",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_R_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/44up1daz0hf/EK_AD_2_EKCH_RNAV_SID_22_R_3_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "40. EKCH RNAV SID RWY 22 R - 4",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_R_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/tzni0qmqq1g/EK_AD_2_EKCH_RNAV_SID_22_R_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "41. EKCH RNAV SID RWY 22 R - 5",
+        "name": "EK_AD_2_EKCH_RNAV_SID_22_R_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fnz0uyf4kh3/EK_AD_2_EKCH_RNAV_SID_22_R_5_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "42. EKCH RNAV SID RWY 12 - 1",
+        "name": "EK_AD_2_EKCH_RNAV_SID_12_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/nyrej0c3ppr/EK_AD_2_EKCH_RNAV_SID_12_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "43. EKCH RNAV SID RWY 12 - 2",
+        "name": "EK_AD_2_EKCH_RNAV_SID_12_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fzh1wj4dkj1/EK_AD_2_EKCH_RNAV_SID_12_2_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "44. EKCH RNAV SID RWY 12 - 3",
+        "name": "EK_AD_2_EKCH_RNAV_SID_12_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/xffib5kq4oj/EK_AD_2_EKCH_RNAV_SID_12_3_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "45. EKCH RNAV SID RWY 12 - 4",
+        "name": "EK_AD_2_EKCH_RNAV_SID_12_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/owjs1ngci4k/EK_AD_2_EKCH_RNAV_SID_12_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "46. EKCH RNAV SID RWY 12 - 5",
+        "name": "EK_AD_2_EKCH_RNAV_SID_12_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/p4pizljbeuv/EK_AD_2_EKCH_RNAV_SID_12_5_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "47. EKCH RNAV SID RWY 30 - 1",
+        "name": "EK_AD_2_EKCH_RNAV_SID_30_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/owwhwyytzto/EK_AD_2_EKCH_RNAV_SID_30_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "48. EKCH RNAV SID RWY 30 - 2",
+        "name": "EK_AD_2_EKCH_RNAV_SID_30_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/x1gglagf0bt/EK_AD_2_EKCH_RNAV_SID_30_2_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "49. EKCH RNAV SID RWY 30 - 3",
+        "name": "EK_AD_2_EKCH_RNAV_SID_30_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/a5ohf5ukyax/EK_AD_2_EKCH_RNAV_SID_30_3_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "50. EKCH RNAV SID RWY 30 - 4",
+        "name": "EK_AD_2_EKCH_RNAV_SID_30_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/xdtmy2cfze5/EK_AD_2_EKCH_RNAV_SID_30_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "51. EKCH RNAV SID RWY 30 - 5",
+        "name": "EK_AD_2_EKCH_RNAV_SID_30_5_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/hro1od0pqek/EK_AD_2_EKCH_RNAV_SID_30_5_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "52. EKCH RNAV STAR RWY 04 L / R - 1",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_04_L_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/n4j3wcx03rp/EK_AD_2_EKCH_RNAV_STAR_04_L_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "53. EKCH RNAV STAR RWY 04 L / R - 2",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_04_L_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/xqnh1xepkeq/EK_AD_2_EKCH_RNAV_STAR_04_L_R_2_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "54. EKCH RNAV STAR RWY 04 L / R - 3",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_04_L_R_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3n5oclptsoa/EK_AD_2_EKCH_RNAV_STAR_04_L_R_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "55. EKCH RNAV STAR RWY 22 L / R - 1",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_22_L_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/xmpdtc3js0o/EK_AD_2_EKCH_RNAV_STAR_22_L_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "56. EKCH RNAV STAR RWY 22 L / R - 2",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_22_L_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/r1nzcidjr0k/EK_AD_2_EKCH_RNAV_STAR_22_L_R_2_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "57. EKCH RNAV STAR RWY 22 L / R - 3",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_22_L_R_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/hjrskkheed0/EK_AD_2_EKCH_RNAV_STAR_22_L_R_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "58. EKCH RNAV STAR RWY 12 - 1",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_12_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/nkabrifdvvl/EK_AD_2_EKCH_RNAV_STAR_12_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "59. EKCH RNAV STAR RWY 12 - 2",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_12_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dyyvcu4yb1x/EK_AD_2_EKCH_RNAV_STAR_12_2_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "60. EKCH RNAV STAR RWY 12 - 3",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_12_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/iapc1jhpfbd/EK_AD_2_EKCH_RNAV_STAR_12_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "61. EKCH RNAV STAR RWY 30 - 1",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_30_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/cjtb4fu4gqg/EK_AD_2_EKCH_RNAV_STAR_30_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "62. EKCH RNAV STAR RWY 30 - 2",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_30_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/doqtumx1zha/EK_AD_2_EKCH_RNAV_STAR_30_2_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "63. EKCH RNAV STAR RWY 30 - 3",
+        "name": "EK_AD_2_EKCH_RNAV_STAR_30_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/gw1d052hbc1/EK_AD_2_EKCH_RNAV_STAR_30_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "64. EKCH ILS or LOC RWY 04L - 1 (CAT I+II)",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_04_L_1_CAT_I_II_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/e441zdr1g0i/EK_AD_2_EKCH_ILS_or_LOC_RWY_04_L_1_CAT_I_II_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "110.50",
+          "identifier": "CH",
+          "course": "036"
+        }
+      },
+      {
+        "title": "65. EKCH ILS or LOC RWY 04L - 2 (CAT I+II)",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_04_L_2_CAT_I_II_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/4pizzildd30/EK_AD_2_EKCH_ILS_or_LOC_RWY_04_L_2_CAT_I_II_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ZAQQI",
+            "lat": 55.5162083,
+            "lon": 12.3115917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EQJET",
+            "lat": 55.4177917,
+            "lon": 12.5101778,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "BUDIQ",
+            "lat": 55.4352667,
+            "lon": 12.3624028,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH710",
+            "lat": 55.4670417,
+            "lon": 12.4110083,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH4LF",
+          "lat": 55.5172167,
+          "lon": 12.4879833,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ZAQQI",
+              "lat": 55.5162083,
+              "lon": 12.3115917
+            },
+            {
+              "name": "CH713",
+              "lat": 55.5027056,
+              "lon": 12.3388361
+            },
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            }
+          ],
+          [
+            {
+              "name": "EQJET",
+              "lat": 55.4177917,
+              "lon": 12.5101778
+            },
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            }
+          ],
+          [
+            {
+              "name": "BUDIQ",
+              "lat": 55.4352667,
+              "lon": 12.3624028
+            },
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            }
+          ],
+          [
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            },
+            {
+              "name": "CH4LF",
+              "lat": 55.5172167,
+              "lon": 12.4879833
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "110.50",
+          "identifier": "CH",
+          "course": "036"
+        }
+      },
+      {
+        "title": "66. EKCH RNP RWY 04L – 1",
+        "name": "EK_AD_2_EKCH_RNP_RWY_04_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rp4de3nxpu1/EK_AD_2_EKCH_RNP_RWY_04_L_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "67. EKCH RNP RWY 04L - 2",
+        "name": "EK_AD_2_EKCH_RNP_RWY_04_L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/l4irbiu0nhu/EK_AD_2_EKCH_RNP_RWY_04_L_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ZAQQI",
+            "lat": 55.5162083,
+            "lon": 12.3115917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EQJET",
+            "lat": 55.4177917,
+            "lon": 12.5101778,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "BUDIQ",
+            "lat": 55.4352667,
+            "lon": 12.3624028,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH710",
+            "lat": 55.4670417,
+            "lon": 12.4110083,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH4LF",
+          "lat": 55.5172167,
+          "lon": 12.4879833,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ZAQQI",
+              "lat": 55.5162083,
+              "lon": 12.3115917
+            },
+            {
+              "name": "CH713",
+              "lat": 55.5027056,
+              "lon": 12.3388361
+            },
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            }
+          ],
+          [
+            {
+              "name": "EQJET",
+              "lat": 55.4177917,
+              "lon": 12.5101778
+            },
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            }
+          ],
+          [
+            {
+              "name": "BUDIQ",
+              "lat": 55.4352667,
+              "lon": 12.3624028
+            },
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            }
+          ],
+          [
+            {
+              "name": "CH710",
+              "lat": 55.4670417,
+              "lon": 12.4110083
+            },
+            {
+              "name": "CH4LF",
+              "lat": 55.5172167,
+              "lon": 12.4879833
+            }
+          ]
+        ]
+      },
+      {
+        "title": "68. EKCH RNP RWY 04L - 3",
+        "name": "EK_AD_2_EKCH_RNP_RWY_04_L_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/bghfqqw2cdu/EK_AD_2_EKCH_RNP_RWY_04_L_3_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "69. EKCH ILS or LOC RWY 04R - 1",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_04_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/lrgpsbeerbl/EK_AD_2_EKCH_ILS_or_LOC_RWY_04_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.30",
+          "identifier": "NE",
+          "course": "036"
+        }
+      },
+      {
+        "title": "70. EKCH ILS or LOC RWY 04R - 2",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_04_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wiylhxbekc3/EK_AD_2_EKCH_ILS_or_LOC_RWY_04_R_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ZAQQI",
+            "lat": 55.5162083,
+            "lon": 12.3115917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EQJET",
+            "lat": 55.4177917,
+            "lon": 12.5101778,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "CATWU",
+            "lat": 55.4318333,
+            "lon": 12.3695,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH709",
+            "lat": 55.4635028,
+            "lon": 12.4181417,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH4RF",
+          "lat": 55.5286111,
+          "lon": 12.5180278,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ZAQQI",
+              "lat": 55.5162083,
+              "lon": 12.3115917
+            },
+            {
+              "name": "CH713",
+              "lat": 55.5027056,
+              "lon": 12.3388361
+            },
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            }
+          ],
+          [
+            {
+              "name": "EQJET",
+              "lat": 55.4177917,
+              "lon": 12.5101778
+            },
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            }
+          ],
+          [
+            {
+              "name": "CATWU",
+              "lat": 55.4318333,
+              "lon": 12.3695
+            },
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            }
+          ],
+          [
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            },
+            {
+              "name": "CH4RF",
+              "lat": 55.5286111,
+              "lon": 12.5180278
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.30",
+          "identifier": "NE",
+          "course": "036"
+        }
+      },
+      {
+        "title": "71. EKCH RNP RWY 04R – 1",
+        "name": "EK_AD_2_EKCH_RNP_RWY_04_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/f5lrvjua22v/EK_AD_2_EKCH_RNP_RWY_04_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "72. EKCH RNP RWY 04R – 2",
+        "name": "EK_AD_2_EKCH_RNP_RWY_04R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fmuhzlbem2o/EK_AD_2_EKCH_RNP_RWY_04_R_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ZAQQI",
+            "lat": 55.5162083,
+            "lon": 12.3115917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EQJET",
+            "lat": 55.4177917,
+            "lon": 12.5101778,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "CATWU",
+            "lat": 55.4318333,
+            "lon": 12.3695,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH709",
+            "lat": 55.4635028,
+            "lon": 12.4181417,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH4RF",
+          "lat": 55.5286111,
+          "lon": 12.5180278,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ZAQQI",
+              "lat": 55.5162083,
+              "lon": 12.3115917
+            },
+            {
+              "name": "CH713",
+              "lat": 55.5027056,
+              "lon": 12.3388361
+            },
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            }
+          ],
+          [
+            {
+              "name": "EQJET",
+              "lat": 55.4177917,
+              "lon": 12.5101778
+            },
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            }
+          ],
+          [
+            {
+              "name": "CATWU",
+              "lat": 55.4318333,
+              "lon": 12.3695
+            },
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            }
+          ],
+          [
+            {
+              "name": "CH709",
+              "lat": 55.4635028,
+              "lon": 12.4181417
+            },
+            {
+              "name": "CH4RF",
+              "lat": 55.5286111,
+              "lon": 12.5180278
+            }
+          ]
+        ]
+      },
+      {
+        "title": "73. EKCH RNP RWY 04R – 3",
+        "name": "EK_AD_2_EKCH_RNP_RWY_04_R_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5yps01hwpjc/EK_AD_2_EKCH_RNP_RWY_04_R_3_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "74. EKCH ILS or LOC RWY 22L - 1 (CAT I+II+III)",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_22_L_1_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qit2wtigglq/EK_AD_2_EKCH_ILS_or_LOC_RWY_22_L_1_CAT_I_II_III_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.50",
+          "identifier": "OXS",
+          "course": "216"
+        }
+      },
+      {
+        "title": "75. EKCH ILS or LOC RWY 22L - 2 (CAT I+II+III)",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_22_L_2_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/hi3klpc3v2g/EK_AD_2_EKCH_ILS_or_LOC_RWY_22_L_2_CAT_I_II_III_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "VOCXI",
+            "lat": 55.7995611,
+            "lon": 12.7619222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODLAQ",
+            "lat": 55.7007528,
+            "lon": 12.9613361,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EXTAR",
+            "lat": 55.7814722,
+            "lon": 12.9106667,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH610",
+            "lat": 55.7501972,
+            "lon": 12.8617556,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH2LF",
+          "lat": 55.7002778,
+          "lon": 12.7838611,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "VOCXI",
+              "lat": 55.7995611,
+              "lon": 12.7619222
+            },
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            }
+          ],
+          [
+            {
+              "name": "ODLAQ",
+              "lat": 55.7007528,
+              "lon": 12.9613361
+            },
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            }
+          ],
+          [
+            {
+              "name": "EXTAR",
+              "lat": 55.7814722,
+              "lon": 12.9106667
+            },
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            }
+          ],
+          [
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            },
+            {
+              "name": "CH2LF",
+              "lat": 55.7002778,
+              "lon": 12.7838611
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.50",
+          "identifier": "OXS",
+          "course": "216"
+        }
+      },
+      {
+        "title": "76. EKCH RNP RWY 22L – 1",
+        "name": "EK_AD_2_EKCH_RNP_RWY_22_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/xbmxwijqaaj/EK_AD_2_EKCH_RNP_RWY_22_L_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "77. EKCH RNP RWY 22L – 2",
+        "name": "EK_AD_2_EKCH_RNP_RWY_22L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/15akz4jn45b/EK_AD_2_EKCH_RNP_RWY_22_L_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "VOCXI",
+            "lat": 55.7995611,
+            "lon": 12.7619222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODLAQ",
+            "lat": 55.7007528,
+            "lon": 12.9613361,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EXTAR",
+            "lat": 55.7814722,
+            "lon": 12.9106667,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH610",
+            "lat": 55.7501972,
+            "lon": 12.8617556,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH2LF",
+          "lat": 55.7002778,
+          "lon": 12.7838611,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "VOCXI",
+              "lat": 55.7995611,
+              "lon": 12.7619222
+            },
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            }
+          ],
+          [
+            {
+              "name": "ODLAQ",
+              "lat": 55.7007528,
+              "lon": 12.9613361
+            },
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            }
+          ],
+          [
+            {
+              "name": "EXTAR",
+              "lat": 55.7814722,
+              "lon": 12.9106667
+            },
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            }
+          ],
+          [
+            {
+              "name": "CH610",
+              "lat": 55.7501972,
+              "lon": 12.8617556
+            },
+            {
+              "name": "CH2LF",
+              "lat": 55.7002778,
+              "lon": 12.7838611
+            }
+          ]
+        ]
+      },
+      {
+        "title": "78. EKCH RNP RWY 22L – 3",
+        "name": "EK_AD_2_EKCH_RNP_RWY_22_L_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/2f0lpqbnqxb/EK_AD_2_EKCH_RNP_RWY_22_L_3_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "79. EKCH ILS or LOC RWY 22R - 1",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_22_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mmcx1skbydp/EK_AD_2_EKCH_ILS_or_LOC_RWY_22_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "110.90",
+          "identifier": "KLK",
+          "course": "216"
+        }
+      },
+      {
+        "title": "80. EKCH ILS or LOC RWY 22R - 2",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_22_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dkyzgydcmmr/EK_AD_2_EKCH_ILS_or_LOC_RWY_22_R_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "VOCXI",
+            "lat": 55.7995611,
+            "lon": 12.7619222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODLAQ",
+            "lat": 55.7007528,
+            "lon": 12.9613361,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "RUCCI",
+            "lat": 55.7850528,
+            "lon": 12.9036111,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH609",
+            "lat": 55.7541056,
+            "lon": 12.8551778,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH2RF",
+          "lat": 55.6868194,
+          "lon": 12.7502417,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "VOCXI",
+              "lat": 55.7995611,
+              "lon": 12.7619222
+            },
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            }
+          ],
+          [
+            {
+              "name": "RUCCI",
+              "lat": 55.7850528,
+              "lon": 12.9036111
+            },
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            }
+          ],
+          [
+            {
+              "name": "ODLAQ",
+              "lat": 55.7007528,
+              "lon": 12.9613361
+            },
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            }
+          ],
+          [
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            },
+            {
+              "name": "CH2RF",
+              "lat": 55.6868194,
+              "lon": 12.7502417
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "110.90",
+          "identifier": "KLK",
+          "course": "216"
+        }
+      },
+      {
+        "title": "81. EKCH RNP RWY 22R – 1",
+        "name": "EK_AD_2_EKCH_RNP_RWY_22_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5bfbhbvzij2/EK_AD_2_EKCH_RNP_RWY_22_R_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "82. EKCH RNP RWY 22R – 2",
+        "name": "EK_AD_2_EKCH_RNP_RWY_22R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/13v0kvcodeh/EK_AD_2_EKCH_RNP_RWY_22_R_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "VOCXI",
+            "lat": 55.7995611,
+            "lon": 12.7619222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "RUCCI",
+            "lat": 55.7850528,
+            "lon": 12.9036111,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODLAQ",
+            "lat": 55.7007528,
+            "lon": 12.9613361,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH609",
+            "lat": 55.7541056,
+            "lon": 12.8551778,
+            "alt": 2500
+          }
+        ],
+        "faf": {
+          "name": "CH2RF",
+          "lat": 55.6868194,
+          "lon": 12.7502417,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "VOCXI",
+              "lat": 55.7995611,
+              "lon": 12.7619222
+            },
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            }
+          ],
+          [
+            {
+              "name": "RUCCI",
+              "lat": 55.7850528,
+              "lon": 12.9036111
+            },
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            }
+          ],
+          [
+            {
+              "name": "ODLAQ",
+              "lat": 55.7007528,
+              "lon": 12.9613361
+            },
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            }
+          ],
+          [
+            {
+              "name": "CH609",
+              "lat": 55.7541056,
+              "lon": 12.8551778
+            },
+            {
+              "name": "CH2RF",
+              "lat": 55.6868194,
+              "lon": 12.7502417
+            }
+          ]
+        ]
+      },
+      {
+        "title": "83. EKCH RNP RWY 22R – 3",
+        "name": "EK_AD_2_EKCH_RNP_RWY_22_R_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sbqz53pnxzp/EK_AD_2_EKCH_RNP_RWY_22_R_3_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "84. EKCH ILS or LOC RWY 12 - 1",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_12_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fyol5ae3qgt/EK_AD_2_EKCH_ILS_or_LOC_RWY_12_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.90",
+          "identifier": "KA",
+          "course": "118"
+        }
+      },
+      {
+        "title": "85. EKCH ILS or LOC RWY 12 - 2",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_12_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/f1jmrd3nng0/EK_AD_2_EKCH_ILS_or_LOC_RWY_12_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "LICXI",
+            "lat": 55.6873889,
+            "lon": 12.2518389,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "TEBAQ",
+            "lat": 55.7987917,
+            "lon": 12.3808722,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "VECJA",
+            "lat": 55.7610639,
+            "lon": 12.26735,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH513",
+            "lat": 55.7431083,
+            "lon": 12.3162778,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "CH12F",
+          "lat": 55.7067528,
+          "lon": 12.4150083,
+          "alt": 3000
+        },
+        "legs": [
+          [
+            {
+              "name": "LICXI",
+              "lat": 55.6873889,
+              "lon": 12.2518389
+            },
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162778
+            }
+          ],
+          [
+            {
+              "name": "VECJA",
+              "lat": 55.7610639,
+              "lon": 12.26735
+            },
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162778
+            }
+          ],
+          [
+            {
+              "name": "TEBAQ",
+              "lat": 55.7987917,
+              "lon": 12.3808722
+            },
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162778
+            }
+          ],
+          [
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162778
+            },
+            {
+              "name": "CH12F",
+              "lat": 55.7067528,
+              "lon": 12.4150083
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.90",
+          "identifier": "KA",
+          "course": "118"
+        }
+      },
+      {
+        "title": "86. EKCH RNP RWY 12 – 1",
+        "name": "EK_AD_2_EKCH_RNP_RWY_12_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/faiboeuag4t/EK_AD_2_EKCH_RNP_RWY_12_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "87. EKCH RNP RWY 12 – 2",
+        "name": "EK_AD_2_EKCH_RNP_RWY_12_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/phkks2wgkv4/EK_AD_2_EKCH_RNP_RWY_12_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "LICXI",
+            "lat": 55.6873889,
+            "lon": 12.2518389,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "TEBAQ",
+            "lat": 55.7987917,
+            "lon": 12.3808722,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "VECJA",
+            "lat": 55.7610639,
+            "lon": 12.26735,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "CH513",
+            "lat": 55.7431083,
+            "lon": 12.3162667,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "CH12F",
+          "lat": 55.7067528,
+          "lon": 12.4150083,
+          "alt": 3000
+        },
+        "legs": [
+          [
+            {
+              "name": "LICXI",
+              "lat": 55.6873889,
+              "lon": 12.2518389
+            },
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162667
+            }
+          ],
+          [
+            {
+              "name": "VECJA",
+              "lat": 55.7610639,
+              "lon": 12.26735
+            },
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162667
+            }
+          ],
+          [
+            {
+              "name": "TEBAQ",
+              "lat": 55.7987917,
+              "lon": 12.3808722
+            },
+            {
+              "name": "CH513",
+              "lat": 55.7431083,
+              "lon": 12.3162667
+            },
+            {
+              "name": "CH12F",
+              "lat": 55.7067528,
+              "lon": 12.4150083
+            }
+          ]
+        ]
+      },
+      {
+        "title": "88. EKCH RNP RWY 12 – 3",
+        "name": "EK_AD_2_EKCH_RNP_RWY_12_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/md0zmcwoj1p/EK_AD_2_EKCH_RNP_RWY_12_3_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "89. EKCH ILS or LOC RWY 30 - 1",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_30_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/lv30bm2bfdh/EK_AD_2_EKCH_ILS_or_LOC_RWY_30_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "108.90",
+          "identifier": "OY",
+          "course": "298"
+        }
+      },
+      {
+        "title": "90. EKCH ILS or LOC RWY 30 - 2",
+        "name": "EK_AD_2_EKCH_ILS_or_LOC_RWY_30_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/b34vw2yd5p4/EK_AD_2_EKCH_ILS_or_LOC_RWY_30_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ELDAB",
+            "lat": 55.5493694,
+            "lon": 13.0549444,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "HAXHI",
+            "lat": 55.4378944,
+            "lon": 12.9269083,
+            "alt": 3000
+          },
+          {
+            "role": "IAF/IF",
+            "name": "ORZIH",
+            "lat": 55.49365,
+            "lon": 12.9908361,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "CH30F",
+          "lat": 55.5317278,
+          "lon": 12.8884611,
+          "alt": 3000
+        },
+        "legs": [
+          [
+            {
+              "name": "ELDAB",
+              "lat": 55.5493694,
+              "lon": 13.0549444
+            },
+            {
+              "name": "ORZIH",
+              "lat": 55.49365,
+              "lon": 12.9908361
+            }
+          ],
+          [
+            {
+              "name": "HAXHI",
+              "lat": 55.4378944,
+              "lon": 12.9269083
+            },
+            {
+              "name": "ORZIH",
+              "lat": 55.49365,
+              "lon": 12.9908361
+            }
+          ],
+          [
+            {
+              "name": "ORZIH",
+              "lat": 55.49365,
+              "lon": 12.9908361
+            },
+            {
+              "name": "CH30F",
+              "lat": 55.5317278,
+              "lon": 12.8884611
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "108.90",
+          "identifier": "OY",
+          "course": "298"
+        }
+      },
+      {
+        "title": "91. EKCH RNP RWY 30 – 1",
+        "name": "EK_AD_2_EKCH_RNP_RWY_30_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/nuos2y4shxk/EK_AD_2_EKCH_RNP_RWY_30_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "92. EKCH RNP RWY 30 – 2",
+        "name": "EK_AD_2_EKCH_RNP_RWY_30_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/n4thfdqfd5b/EK_AD_2_EKCH_RNP_RWY_30_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ELDAB",
+            "lat": 55.5493694,
+            "lon": 13.0549444,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "HAXHI",
+            "lat": 55.4378944,
+            "lon": 12.9269083,
+            "alt": 3000
+          },
+          {
+            "role": "IAF/IF",
+            "name": "ORZIH",
+            "lat": 55.49365,
+            "lon": 12.9908361,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "CH30F",
+          "lat": 55.5317278,
+          "lon": 12.8884611,
+          "alt": 3000
+        },
+        "legs": [
+          [
+            {
+              "name": "ELDAB",
+              "lat": 55.5493694,
+              "lon": 13.0549444
+            },
+            {
+              "name": "ORZIH",
+              "lat": 55.49365,
+              "lon": 12.9908361
+            }
+          ],
+          [
+            {
+              "name": "HAXHI",
+              "lat": 55.4378944,
+              "lon": 12.9269083
+            },
+            {
+              "name": "ORZIH",
+              "lat": 55.49365,
+              "lon": 12.9908361
+            }
+          ],
+          [
+            {
+              "name": "ORZIH",
+              "lat": 55.49365,
+              "lon": 12.9908361
+            },
+            {
+              "name": "CH30F",
+              "lat": 55.5317278,
+              "lon": 12.8884611
+            }
+          ]
+        ]
+      },
+      {
+        "title": "93. EKCH RNP RWY 30 – 3",
+        "name": "EK_AD_2_EKCH_RNP_RWY_30_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/cqw2cvmk0tw/EK_AD_2_EKCH_RNP_RWY_30_3_en.pdf",
+        "effective": "2025-11-27T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "94. EKCH Noise Monitoring System",
+        "name": "EK_AD_2_EKCH_NOISE_MONITORING_SYSTEM_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/yp4j4d0td34/EK_AD_2_EKCH_NOISE_MONITORING_SYSTEM_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ],
+    "EKBI": [
+      {
+        "title": "01. EKBI Text",
+        "name": "EK_AD_2_EKBI_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ofwnfqxdeqo/EK_AD_2_EKBI_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKBI ADC",
+        "name": "EK_AD_2_EKBI_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/tjqbyu5ti2t/EK_AD_2_EKBI_ADC_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKBI APDC",
+        "name": "EK_AD_2_EKBI_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/an252onzflg/EK_AD_2_EKBI_APDC_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKBI HELC",
+        "name": "EK_AD_2_EKBI_HELC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/4vnz2o3ob4c/EK_AD_2_EKBI_HELC_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKBI GMC - 1",
+        "name": "EK_AD_2_EKBI_GMC_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/obok0tjm2j2/EK_AD_2_EKBI_GMC_1_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKBI GMC - 2",
+        "name": "EK_AD_2_EKBI_GMC_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/s0yesgtjjen/EK_AD_2_EKBI_GMC_2_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKBI GMC - 3",
+        "name": "EK_AD_2_EKBI_GMC_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zkzjfvg5rmz/EK_AD_2_EKBI_GMC_3_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "08. EKBI AOC-A 09",
+        "name": "EK_AD_2_EKBI_AOC_A_09_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/g5gilcazddw/EK_AD_2_EKBI_AOC_A_RWY_09_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": "2027-01-21T00:00:00.000Z"
+      },
+      {
+        "title": "09. EKBI AOC-A 27",
+        "name": "EK_AD_2_EKBI_AOC_A_27_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dtsxqxp5llk/EK_AD_2_EKBI_AOC_A_RWY_27_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "10. EKBI PATC 09",
+        "name": "EK_AD_2_EKBI_PATC_09_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/02ucy1abs3z/EK_AD_2_EKBI_PATC_09_en.pdf",
+        "effective": "2017-07-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "11. EKBI PATC 27",
+        "name": "EK_AD_2_EKBI_PATC_27_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wpxbboq2rz3/EK_AD_2_EKBI_PATC_27_en.pdf",
+        "effective": "2017-07-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "12. EKBI SID (RNAV) RWY 09 - 1",
+        "name": "EK_AD_2_EKBI_SID_RNAV_09_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/nqmzjzv2yex/EK_AD_2_EKBI_SID_RNAV_09_1_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "13. EKBI SID (RNAV) RWY 09 - 2",
+        "name": "EK_AD_2_EKBI_SID_RNAV_09_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/p2hdb0c1lnf/EK_AD_2_EKBI_SID_RNAV_09_2_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "14. EKBI SID (RNAV) RWY 09 - 3",
+        "name": "EK_AD_2_EKBI_SID_RNAV_09_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qtmfcc4xi1x/EK_AD_2_EKBI_SID_RNAV_09_3_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "15. EKBI SID (RNAV) RWY 27 - 1",
+        "name": "EK_AD_2_EKBI_SID_RNAV_27_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/x5514heegpz/EK_AD_2_EKBI_SID_RNAV_27_1_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "16. EKBI SID (RNAV) RWY 27 - 2",
+        "name": "EK_AD_2_EKBI_SID_RNAV_27_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zvgt24qesqv/EK_AD_2_EKBI_SID_RNAV_27_2_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "17. EKBI SID (RNAV) RWY 27 - 3",
+        "name": "EK_AD_2_EKBI_SID_RNAV_27_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/q02bjnd100g/EK_AD_2_EKBI_SID_RNAV_27_3_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "18. EKBI ILS or LOC Z RWY 09 - 1 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_or_LOC_Z_RWY_09_1_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mujn3v0ashi/EK_AD_2_EKBI_ILS_or_LOC_Z_RWY_09_1_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.75",
+          "identifier": "BIL",
+          "course": "082"
+        }
+      },
+      {
+        "title": "19. EKBI ILS or LOC Z RWY 09 - 2 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_OR_LOC_Z_RWY_09_2_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/kaqmzpboqcv/EK_AD_2_EKBI_ILS_OR_LOC_Z_RWY_09_2_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ADABO",
+            "lat": 55.7254389,
+            "lon": 8.6990917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EPARA",
+            "lat": 55.814925,
+            "lon": 8.7510167,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "GIVNA",
+            "lat": 55.6401806,
+            "lon": 8.7697889,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "GELBA",
+            "lat": 55.7294694,
+            "lon": 8.8167778,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "OSLAS",
+          "lat": 55.7346889,
+          "lon": 8.974425,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "EPARA",
+              "lat": 55.814925,
+              "lon": 8.7510167
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "ADABO",
+              "lat": 55.7254389,
+              "lon": 8.6990917
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "GIVNA",
+              "lat": 55.6401806,
+              "lon": 8.7697889
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            },
+            {
+              "name": "OSLAS",
+              "lat": 55.7346889,
+              "lon": 8.974425
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.75",
+          "identifier": "BIL",
+          "course": "082"
+        }
+      },
+      {
+        "title": "20. EKBI ILS or LOC Y RWY 09 - 1 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_or_LOC_Y_RWY_09_1_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/021c3lg1pg0/EK_AD_2_EKBI_ILS_or_LOC_Y_RWY_09_1_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.75",
+          "identifier": "BIL",
+          "course": "082"
+        }
+      },
+      {
+        "title": "21. EKBI ILS or LOC Y RWY 09 - 2 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_OR_LOC_Y_RWY_09_2_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wrsp0kxmjlp/EK_AD_2_EKBI_ILS_OR_LOC_Y_RWY_09_2_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ADABO",
+            "lat": 55.7254389,
+            "lon": 8.6990917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EPARA",
+            "lat": 55.814925,
+            "lon": 8.7510167,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "GIVNA",
+            "lat": 55.6401806,
+            "lon": 8.7697889,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "GELBA",
+            "lat": 55.7294694,
+            "lon": 8.8167778,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "OSLAS",
+          "lat": 55.7346889,
+          "lon": 8.974425,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "EPARA",
+              "lat": 55.814925,
+              "lon": 8.7510167
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "ADABO",
+              "lat": 55.7254389,
+              "lon": 8.6990917
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "GIVNA",
+              "lat": 55.6401806,
+              "lon": 8.7697889
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            },
+            {
+              "name": "OSLAS",
+              "lat": 55.7346889,
+              "lon": 8.974425
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.75",
+          "identifier": "BIL",
+          "course": "082"
+        }
+      },
+      {
+        "title": "22. EKBI RNP RWY 09 - 1",
+        "name": "EK_AD_2_EKBI_RNP_RWY_09_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/0mxfrttsxp1/EK_AD_2_EKBI_RNP_RWY_09_1_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "23. EKBI RNP RWY 09 - 2",
+        "name": "EK_AD_2_EKBI_RNP_RWY_09_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/um0piu1cznh/EK_AD_2_EKBI_RNP_RWY_09_2_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ADABO",
+            "lat": 55.7254389,
+            "lon": 8.6990917,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EPARA",
+            "lat": 55.814925,
+            "lon": 8.7510167,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "GIVNA",
+            "lat": 55.6401806,
+            "lon": 8.7697889,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "GELBA",
+            "lat": 55.7294694,
+            "lon": 8.8167778,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "OSLAS",
+          "lat": 55.7346889,
+          "lon": 8.974425,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "EPARA",
+              "lat": 55.814925,
+              "lon": 8.7510167
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "ADABO",
+              "lat": 55.7254389,
+              "lon": 8.6990917
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "GIVNA",
+              "lat": 55.6401806,
+              "lon": 8.7697889
+            },
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            }
+          ],
+          [
+            {
+              "name": "GELBA",
+              "lat": 55.7294694,
+              "lon": 8.8167778
+            },
+            {
+              "name": "OSLAS",
+              "lat": 55.7346889,
+              "lon": 8.974425
+            }
+          ]
+        ]
+      },
+      {
+        "title": "24. EKBI ILS or LOC Z RWY 27 - 1 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_or_LOC_Z_RWY_27_1_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ihhf5nfihzl/EK_AD_2_EKBI_ILS_or_LOC_Z_RWY_27_1_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "110.70",
+          "identifier": "LEL",
+          "course": "262"
+        }
+      },
+      {
+        "title": "25. EKBI ILS or LOC Z RWY 27 - 2 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_OR_LOC_Z_RWY_27_2_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/tvmhluhhfpv/EK_AD_2_EKBI_ILS_OR_LOC_Z_RWY_27_2_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "UVINA",
+            "lat": 55.6651278,
+            "lon": 9.5772222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "BEVRA",
+            "lat": 55.7542333,
+            "lon": 9.631075,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODNEV",
+            "lat": 55.8399806,
+            "lon": 9.5620583,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "LOKSA",
+            "lat": 55.7509861,
+            "lon": 9.5132361,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "ELRIT",
+          "lat": 55.7459194,
+          "lon": 9.3370889,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ODNEV",
+              "lat": 55.8399806,
+              "lon": 9.5620583
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "BEVRA",
+              "lat": 55.7542333,
+              "lon": 9.631075
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "UVINA",
+              "lat": 55.6651278,
+              "lon": 9.5772222
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            },
+            {
+              "name": "ELRIT",
+              "lat": 55.7459194,
+              "lon": 9.3370889
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "110.70",
+          "identifier": "LEL",
+          "course": "262"
+        }
+      },
+      {
+        "title": "26. EKBI ILS or LOC Y RWY 27 - 1 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_or_LOC_Y_RWY_27_1_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3p0v0flf14f/EK_AD_2_EKBI_ILS_or_LOC_Y_RWY_27_1_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "110.70",
+          "identifier": "LEL",
+          "course": "262"
+        }
+      },
+      {
+        "title": "27. EKBI ILS or LOC Y RWY 27 - 2 (CAT I+II+III)",
+        "name": "EK_AD_2_EKBI_ILS_OR_LOC_Y_RWY_27_2_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rx34nzdrv25/EK_AD_2_EKBI_ILS_OR_LOC_Y_RWY_27_2_CAT_I_II_III_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "UVINA",
+            "lat": 55.6651278,
+            "lon": 9.5772222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "BEVRA",
+            "lat": 55.7542333,
+            "lon": 9.631075,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODNEV",
+            "lat": 55.8399806,
+            "lon": 9.5620583,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "LOKSA",
+            "lat": 55.7509861,
+            "lon": 9.5132361,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "ELRIT",
+          "lat": 55.7459194,
+          "lon": 9.3370889,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ODNEV",
+              "lat": 55.8399806,
+              "lon": 9.5620583
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "BEVRA",
+              "lat": 55.7542333,
+              "lon": 9.631075
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "UVINA",
+              "lat": 55.6651278,
+              "lon": 9.5772222
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            },
+            {
+              "name": "ELRIT",
+              "lat": 55.7459194,
+              "lon": 9.3370889
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "110.70",
+          "identifier": "LEL",
+          "course": "262"
+        }
+      },
+      {
+        "title": "28. EKBI RNP RWY 27 - 1",
+        "name": "EK_AD_2_EKBI_RNP_RWY_27_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/u1nt50vsuxy/EK_AD_2_EKBI_RNP_RWY_27_1_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "29. EKBI RNP RWY 27 - 2",
+        "name": "EK_AD_2_EKBI_RNP_RWY_27_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/00lhu3kbmh3/EK_AD_2_EKBI_RNP_RWY_27_2_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "UVINA",
+            "lat": 55.6651278,
+            "lon": 9.5772222,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "BEVRA",
+            "lat": 55.7542333,
+            "lon": 9.631075,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "ODNEV",
+            "lat": 55.8399806,
+            "lon": 9.5620583,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "LOKSA",
+            "lat": 55.7509861,
+            "lon": 9.5132361,
+            "alt": 3000
+          }
+        ],
+        "faf": {
+          "name": "ELRIT",
+          "lat": 55.7459194,
+          "lon": 9.3370889,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ODNEV",
+              "lat": 55.8399806,
+              "lon": 9.5620583
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "BEVRA",
+              "lat": 55.7542333,
+              "lon": 9.631075
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "UVINA",
+              "lat": 55.6651278,
+              "lon": 9.5772222
+            },
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            }
+          ],
+          [
+            {
+              "name": "LOKSA",
+              "lat": 55.7509861,
+              "lon": 9.5132361
+            },
+            {
+              "name": "ELRIT",
+              "lat": 55.7459194,
+              "lon": 9.3370889
+            }
+          ]
+        ]
+      },
+      {
+        "title": "30. EKBI VAC",
+        "name": "EK_AD_2_EKBI_VAC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ypch3jjylmx/EK_AD_2_EKBI_VAC_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "31. EKBI Glider Areas in TMA",
+        "name": "EK_AD_2_EKBI_GLIDER_AREAS_IN_TMA_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/a4hjjzdbla1/EK_AD_2_EKBI_GLIDER_AREAS_IN_TMA_en.pdf",
+        "effective": "2026-06-11T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ],
+    "EKYT": [
+      {
+        "title": "01. EKYT Text",
+        "name": "EK_AD_2_EKYT_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/z1gbasd2r0r/EK_AD_2_EKYT_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKYT ADC",
+        "name": "EK_AD_2_EKYT_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/hivilqcfymx/EK_AD_2_EKYT_ADC_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKYT APDC",
+        "name": "EK_AD_2_EKYT_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/xi0z3kqbii2/EK_AD_2_EKYT_APDC_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKYT GMC",
+        "name": "EK_AD_2_EKYT_GMC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/oxs3cl4axb4/EK_AD_2_EKYT_GMC_en.pdf",
+        "effective": "2026-09-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKYT AOC - A 08L",
+        "name": "EK_AD_2_EKYT_AOC_A_08_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/vvhs05fmjsy/EK_AD_2_EKYT_AOC_A_08_L_en.pdf",
+        "effective": "2024-10-03T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKYT PATC 26R",
+        "name": "EK_AD_2_EKYT_PATC_26_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ssye3eo5ev3/EK_AD_2_EKYT_PATC_26_R_en.pdf",
+        "effective": "2023-02-23T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKYT ILS or LOC RWY 08L",
+        "name": "EK_AD_2_EKYT_ILS_or_LOC_RWY_08_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/tmldmj0ohye/EK_AD_2_EKYT_ILS_or_LOC_RWY_08_L_en.pdf",
+        "effective": "2025-10-30T00:00:00.000Z",
+        "withdrawn": "2027-01-21T00:00:00.000Z",
+        "iafNote": "AAL R-260 / DME AE 5.2 NM",
+        "startAlt": 2300,
+        "ils": {
+          "frequency": "109.90",
+          "identifier": "AE",
+          "course": "079"
+        }
+      },
+      {
+        "title": "08. EKYT RNP RWY 08L - 1",
+        "name": "EK_AD_2_EKYT_RNP_RWY_08_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/gsmw4pe2muc/EK_AD_2_EKYT_RNP_RWY_08_L_1_en.pdf",
+        "effective": "2025-10-30T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "09. EKYT RNP RWY 08L - 2",
+        "name": "EK_AD_2_EKYT_RNP_RWY_08_L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/q1dfgmncotz/EK_AD_2_EKYT_RNP_RWY_08_L_2_en.pdf",
+        "effective": "2024-10-03T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "TOSVO",
+            "lat": 57.1546667,
+            "lon": 9.4886694,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "KUDEV",
+            "lat": 56.9897556,
+            "lon": 9.5262444,
+            "alt": 2300
+          },
+          {
+            "role": "IF",
+            "name": "GIPUG",
+            "lat": 57.0722222,
+            "lon": 9.5075,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "YT081",
+          "lat": 57.0816333,
+          "lon": 9.6483667,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "TOSVO",
+              "lat": 57.1546667,
+              "lon": 9.4886694
+            },
+            {
+              "name": "GIPUG",
+              "lat": 57.0722222,
+              "lon": 9.5075
+            },
+            {
+              "name": "YT081",
+              "lat": 57.0816333,
+              "lon": 9.6483667
+            }
+          ],
+          [
+            {
+              "name": "KUDEV",
+              "lat": 56.9897556,
+              "lon": 9.5262444
+            },
+            {
+              "name": "GIPUG",
+              "lat": 57.0722222,
+              "lon": 9.5075
+            },
+            {
+              "name": "YT081",
+              "lat": 57.0816333,
+              "lon": 9.6483667
+            }
+          ]
+        ]
+      },
+      {
+        "title": "10. EKYT ILS or LOC RWY 26R - 1 (CAT I + II + III)",
+        "name": "EK_AD_2_EKYT_ILS_or_LOC_RWY_26_R_1_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/4b1gd5d0cvy/EK_AD_2_EKYT_ILS_or_LOC_RWY_26_R_1_CAT_I_II_III_en.pdf",
+        "effective": "2025-10-30T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "111.55",
+          "identifier": "YT",
+          "course": "259"
+        }
+      },
+      {
+        "title": "11. EKYT ILS or LOC RWY 26R - 2 (CAT I + II + III)",
+        "name": "EK_AD_2_EKYT_ILS_or_LOC_RWY_26_R_2_CAT_I_II_III_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/cvty2g3kj1j/EK_AD_2_EKYT_ILS_or_LOC_RWY_26_R_2_CAT_I_II_III_en.pdf",
+        "effective": "2024-10-03T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "UPZIW",
+            "lat": 57.1969167,
+            "lon": 10.2291528,
+            "alt": 2000
+          },
+          {
+            "role": "IAF/IF",
+            "name": "BAKIT",
+            "lat": 57.1161111,
+            "lon": 10.1930556,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "EWTIQ",
+            "lat": 57.0415917,
+            "lon": 10.2608111,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "YT261",
+          "lat": 57.1082333,
+          "lon": 10.0617528,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "UPZIW",
+              "lat": 57.1969167,
+              "lon": 10.2291528
+            },
+            {
+              "name": "BAKIT",
+              "lat": 57.1161111,
+              "lon": 10.1930556
+            }
+          ],
+          [
+            {
+              "name": "EWTIQ",
+              "lat": 57.0415917,
+              "lon": 10.2608111
+            },
+            {
+              "name": "BAKIT",
+              "lat": 57.1161111,
+              "lon": 10.1930556
+            }
+          ],
+          [
+            {
+              "name": "BAKIT",
+              "lat": 57.1161111,
+              "lon": 10.1930556
+            },
+            {
+              "name": "YT261",
+              "lat": 57.1082333,
+              "lon": 10.0617528
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "111.55",
+          "identifier": "YT",
+          "course": "259"
+        }
+      },
+      {
+        "title": "12. EKYT RNP RWY 26R - 1",
+        "name": "EK_AD_2_EKYT_RNP_RWY_26_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sw42k3nd0jv/EK_AD_2_EKYT_RNP_RWY_26_R_1_en.pdf",
+        "effective": "2025-10-30T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "13. EKYT RNP RWY 26R - 2",
+        "name": "EK_AD_2_EKYT_RNP_RWY_26_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fhzgprtnwoc/EK_AD_2_EKYT_RNP_RWY_26_R_2_en.pdf",
+        "effective": "2024-10-03T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "UPZIW",
+            "lat": 57.1969167,
+            "lon": 10.2291528,
+            "alt": 2000
+          },
+          {
+            "role": "IAF/IF",
+            "name": "BAKIT",
+            "lat": 57.1161111,
+            "lon": 10.1930556,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "EWTIQ",
+            "lat": 57.0415917,
+            "lon": 10.2608111,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "YT261",
+          "lat": 57.1082333,
+          "lon": 10.0617528,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "UPZIW",
+              "lat": 57.1969167,
+              "lon": 10.2291528
+            },
+            {
+              "name": "BAKIT",
+              "lat": 57.1161111,
+              "lon": 10.1930556
+            }
+          ],
+          [
+            {
+              "name": "EWTIQ",
+              "lat": 57.0415917,
+              "lon": 10.2608111
+            },
+            {
+              "name": "BAKIT",
+              "lat": 57.1161111,
+              "lon": 10.1930556
+            }
+          ],
+          [
+            {
+              "name": "BAKIT",
+              "lat": 57.1161111,
+              "lon": 10.1930556
+            },
+            {
+              "name": "YT261",
+              "lat": 57.1082333,
+              "lon": 10.0617528
+            }
+          ]
+        ]
+      }
+    ],
+    "EKAH": [
+      {
+        "title": "01. EKAH Text",
+        "name": "EK_AD_2_EKAH_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/enxqwist0up/EK_AD_2_EKAH_en.pdf",
+        "effective": "2025-10-02T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKAH ADC",
+        "name": "EK_AD_2_EKAH_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/af0yketiw3q/EK_AD_2_EKAH_ADC_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKAH APDC",
+        "name": "EK_AD_2_EKAH_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sa3zntfdmjc/EK_AD_2_EKAH_APDC_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKAH AOC - A 10R",
+        "name": "EK_AD_2_EKAH_AOC_A_10_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ydruism2uts/EK_AD_2_EKAH_AOC_A_10_R_en.pdf",
+        "effective": "2023-11-02T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKAH AOC - A 28L",
+        "name": "EK_AD_2_EKAH_AOC_A_28_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/p2iqgd3mvwx/EK_AD_2_EKAH_AOC_A_28_L_en.pdf",
+        "effective": "2023-11-02T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKAH PATC 28L",
+        "name": "EK_AD_2_EKAH_PATC_28L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dwrcp3iudum/EK_AD_2_EKAH_PATC_28L_en.pdf",
+        "effective": "2023-11-02T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKAH ILS RWY 10R",
+        "name": "EK_AD_2_EKAH_ILS_RWY_10_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/uzngc5lpzp1/EK_AD_2_EKAH_ILS_RWY_10_R_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "GINUB",
+            "lat": 56.2619833,
+            "lon": 10.2327417,
+            "alt": 2100
+          },
+          {
+            "role": "IAF",
+            "name": "RUDOV",
+            "lat": 56.348775,
+            "lon": 10.1597306,
+            "alt": 2300
+          },
+          {
+            "role": "IAF",
+            "name": "ALINI",
+            "lat": 56.416575,
+            "lon": 10.2817583,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "MOMZE",
+            "lat": 56.3343167,
+            "lon": 10.3078444,
+            "alt": 2000
+          }
+        ],
+        "ils": {
+          "frequency": "111.90",
+          "identifier": "AAR",
+          "course": "096"
+        }
+      },
+      {
+        "title": "08. EKAH RNP RWY 10R - 1",
+        "name": "EK_AD_2_EKAH_RNP_RWY_10_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jyb1szmi54l/EK_AD_2_EKAH_RNP_RWY_10_R_1_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "09. EKAH RNP RWY 10R - 2",
+        "name": "EK_AD_2_EKAH_RNP_RWY_10_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/oofz5fkxsiy/EK_AD_2_EKAH_RNP_RWY_10_R_2_en.pdf",
+        "effective": "2024-05-16T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ALINI",
+            "lat": 56.416575,
+            "lon": 10.2817583,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "RUDOV",
+            "lat": 56.348775,
+            "lon": 10.1597306,
+            "alt": 2300
+          },
+          {
+            "role": "IAF",
+            "name": "GINUB",
+            "lat": 56.2619833,
+            "lon": 10.2327417,
+            "alt": 2100
+          },
+          {
+            "role": "IF",
+            "name": "MOMZE",
+            "lat": 56.3343167,
+            "lon": 10.3078444,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "AH101",
+          "lat": 56.3227417,
+          "lon": 10.4246833,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ALINI",
+              "lat": 56.416575,
+              "lon": 10.2817583
+            },
+            {
+              "name": "MOMZE",
+              "lat": 56.3343167,
+              "lon": 10.3078444
+            }
+          ],
+          [
+            {
+              "name": "RUDOV",
+              "lat": 56.348775,
+              "lon": 10.1597306
+            },
+            {
+              "name": "MOMZE",
+              "lat": 56.3343167,
+              "lon": 10.3078444
+            }
+          ],
+          [
+            {
+              "name": "GINUB",
+              "lat": 56.2619833,
+              "lon": 10.2327417
+            },
+            {
+              "name": "MOMZE",
+              "lat": 56.3343167,
+              "lon": 10.3078444
+            },
+            {
+              "name": "AH101",
+              "lat": 56.3227417,
+              "lon": 10.4246833
+            }
+          ]
+        ]
+      },
+      {
+        "title": "10. EKAH NDB RWY 10R",
+        "name": "EK_AD_2_EKAH_NDB_RWY_10_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sp0hqqvb0yk/EK_AD_2_EKAH_NDB_RWY_10_R_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "NDB TL",
+        "startAlt": 2000
+      },
+      {
+        "title": "11. EKAH ILS RWY 28L",
+        "name": "EK_AD_2_EKAH_ILS_RWY_28_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/201hg3fmbp1/EK_AD_2_EKAH_ILS_RWY_28_L_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "IBEKO",
+            "lat": 56.2561639,
+            "lon": 11.0772361,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "DESOM",
+            "lat": 56.1891528,
+            "lon": 10.9543167,
+            "alt": 2100
+          },
+          {
+            "role": "IAF",
+            "name": "BADUT",
+            "lat": 56.34345,
+            "lon": 11.0061639,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "URUPA",
+            "lat": 56.2715444,
+            "lon": 10.9297222,
+            "alt": 2000
+          }
+        ],
+        "ils": {
+          "frequency": "111.10",
+          "identifier": "TR",
+          "course": "277"
+        }
+      },
+      {
+        "title": "12. EKAH RNP RWY 28L - 1",
+        "name": "EK_AD_2_EKAH_RNP_RWY_28_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qa4pgcunph1/EK_AD_2_EKAH_RNP_RWY_28_L_1_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "13. EKAH RNP RWY 28L - 2",
+        "name": "EK_AD_2_EKAH_RNP_RWY_28_L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/asuoabau52g/EK_AD_2_EKAH_RNP_RWY_28_L_2_en.pdf",
+        "effective": "2024-06-13T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "DESOM",
+            "lat": 56.1891528,
+            "lon": 10.9543167,
+            "alt": 2100
+          },
+          {
+            "role": "IAF",
+            "name": "IBEKO",
+            "lat": 56.2561639,
+            "lon": 11.0772361,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "BADUT",
+            "lat": 56.34345,
+            "lon": 11.0061639,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "URUPA",
+            "lat": 56.2715444,
+            "lon": 10.9297222,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "AH281",
+          "lat": 56.2835056,
+          "lon": 10.8137722,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "DESOM",
+              "lat": 56.1891528,
+              "lon": 10.9543167
+            },
+            {
+              "name": "URUPA",
+              "lat": 56.2715444,
+              "lon": 10.9297222
+            }
+          ],
+          [
+            {
+              "name": "IBEKO",
+              "lat": 56.2561639,
+              "lon": 11.0772361
+            },
+            {
+              "name": "URUPA",
+              "lat": 56.2715444,
+              "lon": 10.9297222
+            }
+          ],
+          [
+            {
+              "name": "BADUT",
+              "lat": 56.34345,
+              "lon": 11.0061639
+            },
+            {
+              "name": "URUPA",
+              "lat": 56.2715444,
+              "lon": 10.9297222
+            },
+            {
+              "name": "AH281",
+              "lat": 56.2835056,
+              "lon": 10.8137722
+            }
+          ]
+        ]
+      },
+      {
+        "title": "14. EKAH NDB RWY 28L",
+        "name": "EK_AD_2_EKAH_NDB_RWY_28_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dhjphvljmas/EK_AD_2_EKAH_NDB_RWY_28_L_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "NDB TL",
+        "startAlt": 2000
+      },
+      {
+        "title": "15. EKAH VAC",
+        "name": "EK_AD_2_EKAH_VAC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/gu11enpzxqn/EK_AD_2_EKAH_VAC_en.pdf",
+        "effective": "2024-09-05T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "16. EKAH Glider Area in TMA",
+        "name": "EK_AD_2_EKAH_GLIDER_AREA_IN_TMA_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/bzuatxrspri/EK_AD_2_EKAH_GLIDER_AREA_IN_TMA_en.pdf",
+        "effective": "2026-10-01T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ],
+    "EKRK": [
+      {
+        "title": "01. EKRK Text",
+        "name": "EK_AD_2_EKRK_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/t01xrspvguf/EK_AD_2_EKRK_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKRK ADC",
+        "name": "EK_AD_2_EKRK_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/hhoy5rjvgsm/EK_AD_2_EKRK_ADC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKRK APDC",
+        "name": "EK_AD_2_EKRK_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3e3xemez11i/EK_AD_2_EKRK_APDC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKRK HELC",
+        "name": "EK_AD_2_EKRK_HELC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jq1oesfh2ws/EK_AD_2_EKRK_HELC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKRK GMC - 1",
+        "name": "EK_AD_2_EKRK_GMC_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/asyi2r05gqc/EK_AD_2_EKRK_GMC_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKRK GMC - 2",
+        "name": "EK_AD_2_EKRK_GMC_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/m5jd2fvjs2g/EK_AD_2_EKRK_GMC_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKRK GMC - 3",
+        "name": "EK_AD_2_EKRK_GMC_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/smg544twixp/EK_AD_2_EKRK_GMC_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "08. EKRK GMC - 4",
+        "name": "EK_AD_2_EKRK_GMC_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5qp2frk5zbc/EK_AD_2_EKRK_GMC_4_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "09. EKRK AOC - A RWY 03",
+        "name": "EK_AD_2_EKRK_AOC_A_03_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5ubkmepxw5k/EK_AD_2_EKRK_AOC_A_03_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "10. EKRK AOC - A RWY 11",
+        "name": "EK_AD_2_EKRK_AOC_A_11_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/aodffotp5y2/EK_AD_2_EKRK_AOC_A_11_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "11. EKRK AOC - A RWY 21",
+        "name": "EK_AD_2_EKRK_AOC_A_21_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qo3npch3s4o/EK_AD_2_EKRK_AOC_A_21_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "12. EKRK AOC - A RWY 29",
+        "name": "EK_AD_2_EKRK_AOC_A_29_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dkjnff52f0n/EK_AD_2_EKRK_AOC_A_29_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "13. EKRK IFR DEP - 1",
+        "name": "EK_AD_2_EKRK_IFR_DEP_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/1jjtnapxoew/EK_AD_2_EKRK_IFR_DEP_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "14. EKRK IFR DEP - 2",
+        "name": "EK_AD_2_EKRK_IFR_DEP_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/da1cg5s40ea/EK_AD_2_EKRK_IFR_DEP_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "15. EKRK IFR DEP - 3",
+        "name": "EK_AD_2_EKRK_IFR_DEP_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mof0l2llzsu/EK_AD_2_EKRK_IFR_DEP_3_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "16. EKRK IFR DEP - 4",
+        "name": "EK_AD_2_EKRK_IFR_DEP_4_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/s1gu202c1w0/EK_AD_2_EKRK_IFR_DEP_4_en.pdf",
+        "effective": "2024-11-28T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "17. RNAV (GNSS) RWY 03 - 1",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_03_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5djin44xry0/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_03_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "18. RNAV (GNSS) RWY 03 - 2",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_03_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rtwl00mstre/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_03_2_en.pdf",
+        "effective": "2018-03-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "GATMA",
+            "lat": 55.4682639,
+            "lon": 11.847675,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "SISVA",
+            "lat": 55.3812861,
+            "lon": 11.9166583,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "EGABA",
+            "lat": 55.3882444,
+            "lon": 12.0838139,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "RK376",
+            "lat": 55.4620778,
+            "lon": 11.9052139,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "RK375",
+            "lat": 55.409875,
+            "lon": 11.9465583,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "RK374",
+            "lat": 55.4527472,
+            "lon": 11.9914861,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "RK373",
+          "lat": 55.5070278,
+          "lon": 12.0485417
+        },
+        "legs": [
+          [
+            {
+              "name": "GATMA",
+              "lat": 55.4682639,
+              "lon": 11.847675
+            },
+            {
+              "name": "RK376",
+              "lat": 55.4620778,
+              "lon": 11.9052139
+            },
+            {
+              "name": "RK374",
+              "lat": 55.4527472,
+              "lon": 11.9914861
+            },
+            {
+              "name": "RK373",
+              "lat": 55.5070278,
+              "lon": 12.0485417
+            }
+          ],
+          [
+            {
+              "name": "SISVA",
+              "lat": 55.3812861,
+              "lon": 11.9166583
+            },
+            {
+              "name": "RK375",
+              "lat": 55.409875,
+              "lon": 11.9465583
+            },
+            {
+              "name": "RK374",
+              "lat": 55.4527472,
+              "lon": 11.9914861
+            },
+            {
+              "name": "RK373",
+              "lat": 55.5070278,
+              "lon": 12.0485417
+            }
+          ],
+          [
+            {
+              "name": "EGABA",
+              "lat": 55.3882444,
+              "lon": 12.0838139
+            },
+            {
+              "name": "RK374",
+              "lat": 55.4527472,
+              "lon": 11.9914861
+            },
+            {
+              "name": "RK373",
+              "lat": 55.5070278,
+              "lon": 12.0485417
+            }
+          ]
+        ]
+      },
+      {
+        "title": "19. ILS RWY 11 (ACFT CAT A+B)",
+        "name": "EK_AD_2_EKRK_ILS_RWY_11_ACFT_CAT_A_B_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/glmjaq5zwlm/EK_AD_2_EKRK_ILS_RWY_11_ACFT_CAT_A_B_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "FISKO or DME KOR 12 NM",
+        "startAlt": 3000,
+        "ils": {
+          "frequency": "111.50",
+          "identifier": "KV",
+          "course": "111"
+        }
+      },
+      {
+        "title": "20. ILS RWY 11 (ACFT CAT C+D)",
+        "name": "EK_AD_2_EKRK_ILS_RWY_11_ACFT_CAT_C_D_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/bbedc5wu0sh/EK_AD_2_EKRK_ILS_RWY_11_ACFT_CAT_C_D_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "FISKO or DME KOR 12 NM",
+        "startAlt": 3000,
+        "ils": {
+          "frequency": "111.50",
+          "identifier": "KV",
+          "course": "111"
+        }
+      },
+      {
+        "title": "21. RNAV (GNSS) RWY 11 - 1 (ACFT CAT A+B)",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_1_ACFT_CAT_A_B_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/yqygs43smwp/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_1_ACFT_CAT_A_B_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "22. RNAV (GNSS) RWY 11 - 2 (ACFT CAT A+B)",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_2_ACFT_CAT_A_B_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/n5jt2gbqasf/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_2_ACFT_CAT_A_B_en.pdf",
+        "effective": "2018-03-01T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "RK365",
+            "lat": 55.6838722,
+            "lon": 11.7770417,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "RK364",
+            "lat": 55.6119778,
+            "lon": 11.8077306,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "RK363",
+            "lat": 55.6230167,
+            "lon": 11.9970694,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "RK366",
+            "lat": 55.6607833,
+            "lon": 11.8578778
+          }
+        ],
+        "faf": {
+          "name": "RK363",
+          "lat": 55.6230167,
+          "lon": 11.9970694
+        },
+        "legs": [
+          [
+            {
+              "name": "RK365",
+              "lat": 55.6838722,
+              "lon": 11.7770417
+            },
+            {
+              "name": "RK368",
+              "lat": 55.6356722,
+              "lon": 11.9514833
+            },
+            {
+              "name": "RK363",
+              "lat": 55.6230167,
+              "lon": 11.9970694
+            }
+          ],
+          [
+            {
+              "name": "RK364",
+              "lat": 55.6119778,
+              "lon": 11.8077306
+            },
+            {
+              "name": "RK366",
+              "lat": 55.6607833,
+              "lon": 11.8578778
+            },
+            {
+              "name": "RK368",
+              "lat": 55.6356722,
+              "lon": 11.9514833
+            },
+            {
+              "name": "RK363",
+              "lat": 55.6230167,
+              "lon": 11.9970694
+            }
+          ],
+          [
+            {
+              "name": "RK363",
+              "lat": 55.6230167,
+              "lon": 11.9970694
+            },
+            {
+              "name": "RK371",
+              "lat": 55.6313972,
+              "lon": 11.8659806
+            },
+            {
+              "name": "RK368",
+              "lat": 55.6356722,
+              "lon": 11.9514833
+            },
+            {
+              "name": "RK363",
+              "lat": 55.6230167,
+              "lon": 11.9970694
+            }
+          ]
+        ]
+      },
+      {
+        "title": "23. RNAV (GNSS) RWY 11 - 1 (ACFT CAT C+D)",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_1_ACFT_CAT_C_D_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ci331oi0pim/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_1_ACFT_CAT_C_D_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "24. RNAV (GNSS) RWY 11 - 2 (ACFT CAT C+D)",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_2_ACFT_CAT_C_D_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/bzliqn4svmg/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_11_2_ACFT_CAT_C_D_en.pdf",
+        "effective": "2018-03-01T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "RK365",
+            "lat": 55.6838722,
+            "lon": 11.7770417,
+            "alt": 3000
+          },
+          {
+            "role": "IAF",
+            "name": "RK364",
+            "lat": 55.6119778,
+            "lon": 11.8077306,
+            "alt": 3000
+          },
+          {
+            "role": "IF",
+            "name": "RK366",
+            "lat": 55.6607833,
+            "lon": 11.8578778
+          }
+        ],
+        "faf": {
+          "name": "RK363",
+          "lat": 55.6230167,
+          "lon": 11.9970694
+        },
+        "legs": [
+          [
+            {
+              "name": "RK365",
+              "lat": 55.6838722,
+              "lon": 11.7770417
+            },
+            {
+              "name": "RK368",
+              "lat": 55.6356722,
+              "lon": 11.9514833
+            },
+            {
+              "name": "RK363",
+              "lat": 55.6230167,
+              "lon": 11.9970694
+            }
+          ],
+          [
+            {
+              "name": "RK364",
+              "lat": 55.6119778,
+              "lon": 11.8077306
+            },
+            {
+              "name": "RK366",
+              "lat": 55.6607833,
+              "lon": 11.8578778
+            },
+            {
+              "name": "RK368",
+              "lat": 55.6356722,
+              "lon": 11.9514833
+            },
+            {
+              "name": "RK363",
+              "lat": 55.6230167,
+              "lon": 11.9970694
+            }
+          ]
+        ]
+      },
+      {
+        "title": "25. NDB RWY 11 (ACFT CAT A+B)",
+        "name": "EK_AD_2_EKRK_NDB_RWY_11_ACFT_CAT_A_B_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3wbivxtyfpd/EK_AD_2_EKRK_NDB_RWY_11_ACFT_CAT_A_B_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "iafNote": "DME KOR 12 NM",
+        "startAlt": 3000,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "FISKO",
+            "lat": 55.6847222,
+            "lon": 11.7711111,
+            "alt": 3000
+          }
+        ]
+      },
+      {
+        "title": "26. NDB RWY 11 (ACFT CAT C+D)",
+        "name": "EK_AD_2_EKRK_NDB_RWY_11_ACFT_CAT_C_D_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zulqzvzjmb2/EK_AD_2_EKRK_NDB_RWY_11_ACFT_CAT_C_D_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "iafNote": "DME KOR 12 NM",
+        "startAlt": 3000,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "FISKO",
+            "lat": 55.6847222,
+            "lon": 11.7711111,
+            "alt": 3000
+          }
+        ]
+      },
+      {
+        "title": "27. ILS RWY 21",
+        "name": "EK_AD_2_EKRK_ILS_RWY_21_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/crguzny3rg1/EK_AD_2_EKRK_ILS_RWY_21_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "MALIX",
+        "startAlt": 3000,
+        "ils": {
+          "frequency": "108.70",
+          "identifier": "SN",
+          "course": "206"
+        }
+      },
+      {
+        "title": "28. RNAV (GNSS) RWY 29 - 1",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_29_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zjiiv3usmt5/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_29_1_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "29. RNAV (GNSS) RWY 29 - 2",
+        "name": "EK_AD_2_EKRK_RNAV_(GNSS)_RWY_29_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wg3ndh5bgnc/EK_AD_2_EKRK_RNAV_(GNSS)_RWY_29_2_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "NUSMO",
+            "lat": 55.5929611,
+            "lon": 12.4369417,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "VIBUM",
+            "lat": 55.4809056,
+            "lon": 12.5028889,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "SOTAS",
+            "lat": 55.4434,
+            "lon": 12.305725,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "RK292",
+            "lat": 55.5182,
+            "lon": 12.3712083,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "RK291",
+          "lat": 55.5461778,
+          "lon": 12.2719306
+        },
+        "legs": [
+          [
+            {
+              "name": "NUSMO",
+              "lat": 55.5929611,
+              "lon": 12.4369417
+            },
+            {
+              "name": "RK292",
+              "lat": 55.5182,
+              "lon": 12.3712083
+            },
+            {
+              "name": "RK291",
+              "lat": 55.5461778,
+              "lon": 12.2719306
+            }
+          ],
+          [
+            {
+              "name": "VIBUM",
+              "lat": 55.4809056,
+              "lon": 12.5028889
+            },
+            {
+              "name": "RK292",
+              "lat": 55.5182,
+              "lon": 12.3712083
+            },
+            {
+              "name": "RK291",
+              "lat": 55.5461778,
+              "lon": 12.2719306
+            }
+          ],
+          [
+            {
+              "name": "SOTAS",
+              "lat": 55.4434,
+              "lon": 12.305725
+            },
+            {
+              "name": "RK292",
+              "lat": 55.5182,
+              "lon": 12.3712083
+            },
+            {
+              "name": "RK291",
+              "lat": 55.5461778,
+              "lon": 12.2719306
+            }
+          ]
+        ]
+      },
+      {
+        "title": "30. EKRK Noise Abatement Procedures",
+        "name": "EK_AD_2_EKRK_NOISE_ABATEMENT_PROCEDURES_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dehrl45uawl/EK_AD_2_EKRK_NOISE_ABATEMENT_PROCEDURES_en.pdf",
+        "effective": "2025-09-04T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ],
+    "EKSB": [
+      {
+        "title": "01. EKSB Text",
+        "name": "EK_AD_2_EKSB_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dosqchybs2a/EK_AD_2_EKSB_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKSB ADC",
+        "name": "EK_AD_2_EKSB_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/1nwcu3jqgef/EK_AD_2_EKSB_ADC_en.pdf",
+        "effective": "2026-02-19T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKSB RNP RWY 14 - 1",
+        "name": "EK_AD_2_EKSB_RNP_RWY_14_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zzpd3okltuo/EK_AD_2_EKSB_RNP_RWY_14_1_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKSB RNP RWY 14 - 2",
+        "name": "EK_AD_2_EKSB_RNP_RWY_14_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/t2lb5ug44z3/EK_AD_2_EKSB_RNP_RWY_14_2_en.pdf",
+        "effective": "2021-05-20T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "BUKAL",
+            "lat": 55.1658389,
+            "lon": 9.6702694,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "KELEP",
+            "lat": 55.1561361,
+            "lon": 9.5037472,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "LONPA",
+            "lat": 55.0631944,
+            "lon": 9.4630083,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "SB142",
+            "lat": 55.0929361,
+            "lon": 9.5990778,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "SB141",
+          "lat": 55.0457056,
+          "lon": 9.6700139,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "LONPA",
+              "lat": 55.0631944,
+              "lon": 9.4630083
+            },
+            {
+              "name": "SB142",
+              "lat": 55.0929361,
+              "lon": 9.5990778
+            }
+          ],
+          [
+            {
+              "name": "KELEP",
+              "lat": 55.1561361,
+              "lon": 9.5037472
+            },
+            {
+              "name": "SB142",
+              "lat": 55.0929361,
+              "lon": 9.5990778
+            }
+          ],
+          [
+            {
+              "name": "BUKAL",
+              "lat": 55.1658389,
+              "lon": 9.6702694
+            },
+            {
+              "name": "SB142",
+              "lat": 55.0929361,
+              "lon": 9.5990778
+            }
+          ],
+          [
+            {
+              "name": "SB142",
+              "lat": 55.0929361,
+              "lon": 9.5990778
+            },
+            {
+              "name": "SB141",
+              "lat": 55.0457056,
+              "lon": 9.6700139
+            }
+          ]
+        ]
+      },
+      {
+        "title": "05. EKSB ILS or LOC RWY 32",
+        "name": "EK_AD_2_EKSB_ILS_LOC_RWY_32_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fj1gpqklzei/EK_AD_2_EKSB_ILS_LOC_RWY_32_en.pdf",
+        "effective": "2026-02-19T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "LIBRI",
+            "lat": 54.8615639,
+            "lon": 10.1233861,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "SB322",
+            "lat": 54.8324083,
+            "lon": 9.9877139,
+            "alt": 2000
+          }
+        ],
+        "ils": {
+          "frequency": "111.15",
+          "identifier": "CIM",
+          "course": "317"
+        }
+      },
+      {
+        "title": "06. EKSB RNP RWY 32 - 1",
+        "name": "EK_AD_2_EKSB_RNP_RWY_32_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/elr5v2ttbzh/EK_AD_2_EKSB_RNP_RWY_32_1_en.pdf",
+        "effective": "2026-02-19T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKSB RNP RWY 32 - 2",
+        "name": "EK_AD_2_EKSB_RNP_RWY_32_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qgxfrohg2ih/EK_AD_2_EKSB_RNP_RWY_32_2_en.pdf",
+        "effective": "2021-05-20T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "LIBRI",
+            "lat": 54.8615639,
+            "lon": 10.1233861,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "SB322",
+            "lat": 54.8324083,
+            "lon": 9.9877139,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "SB321",
+          "lat": 54.8801528,
+          "lon": 9.9170389,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "LIBRI",
+              "lat": 54.8615639,
+              "lon": 10.1233861
+            },
+            {
+              "name": "SB322",
+              "lat": 54.8324083,
+              "lon": 9.9877139
+            },
+            {
+              "name": "SB321",
+              "lat": 54.8801528,
+              "lon": 9.9170389
+            }
+          ]
+        ]
+      }
+    ],
+    "EKRN": [
+      {
+        "title": "01. EKRN Text",
+        "name": "EK_AD_2_EKRN_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jyhbnrw51ib/EK_AD_2_EKRN_en.pdf",
+        "effective": "2026-08-06T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKRN ADC",
+        "name": "EK_AD_2_EKRN_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/5wiyz3tepfu/EK_AD_2_EKRN_ADC_en.pdf",
+        "effective": "2026-06-11T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKRN APDC",
+        "name": "EK_AD_2_EKRN_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zoicmojexxs/EK_AD_2_EKRN_APDC_en.pdf",
+        "effective": "2026-06-11T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKRN ILS RWY 11 - 1",
+        "name": "EK_AD_2_EKRN_ILS_RWY_11_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fifz2ousuhx/EK_AD_2_EKRN_ILS_RWY_11_1_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.35",
+          "identifier": "IAR",
+          "course": "107"
+        }
+      },
+      {
+        "title": "05. EKRN ILS RWY 11 - 2",
+        "name": "EK_AD_2_EKRN_ILS_RWY_11_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/baoxnxm4hg3/EK_AD_2_EKRN_ILS_RWY_11_2_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "OGTET",
+            "lat": 55.2180361,
+            "lon": 14.4815333,
+            "alt": 2400
+          },
+          {
+            "role": "IAF",
+            "name": "UMVAP",
+            "lat": 55.1683194,
+            "lon": 14.3441167,
+            "alt": 2400
+          },
+          {
+            "role": "IAF",
+            "name": "LUKAG",
+            "lat": 55.0728278,
+            "lon": 14.3805444,
+            "alt": 2400
+          },
+          {
+            "role": "IF",
+            "name": "MOQAQ",
+            "lat": 55.1342917,
+            "lon": 14.4768,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "RN11F",
+          "lat": 55.1060556,
+          "lon": 14.5892583,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "OGTET",
+              "lat": 55.2180361,
+              "lon": 14.4815333
+            },
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            }
+          ],
+          [
+            {
+              "name": "UMVAP",
+              "lat": 55.1683194,
+              "lon": 14.3441167
+            },
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            }
+          ],
+          [
+            {
+              "name": "LUKAG",
+              "lat": 55.0728278,
+              "lon": 14.3805444
+            },
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            }
+          ],
+          [
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            },
+            {
+              "name": "RN11F",
+              "lat": 55.1060556,
+              "lon": 14.5892583
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.35",
+          "identifier": "IAR",
+          "course": "107"
+        }
+      },
+      {
+        "title": "06. EKRN RNP RWY 11 - 1",
+        "name": "EK_AD_2_EKRN_RNP_RWY_11_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ilepuschfr4/EK_AD_2_EKRN_RNP_RWY_11_1_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKRN RNP RWY 11 - 2",
+        "name": "EK_AD_2_EKRN_RNP_RWY_11_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zc3s5kdyqca/EK_AD_2_EKRN_RNP_RWY_11_2_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "OGTET",
+            "lat": 55.2180361,
+            "lon": 14.4815333,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "UMVAP",
+            "lat": 55.1683194,
+            "lon": 14.3441167,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "LUKAG",
+            "lat": 55.0728278,
+            "lon": 14.3805444,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "MOQAQ",
+            "lat": 55.1342917,
+            "lon": 14.4768,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "POWQU",
+          "lat": 55.106925,
+          "lon": 14.5858111,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "OGTET",
+              "lat": 55.2180361,
+              "lon": 14.4815333
+            },
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            },
+            {
+              "name": "POWQU",
+              "lat": 55.106925,
+              "lon": 14.5858111
+            }
+          ],
+          [
+            {
+              "name": "UMVAP",
+              "lat": 55.1683194,
+              "lon": 14.3441167
+            },
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            },
+            {
+              "name": "POWQU",
+              "lat": 55.106925,
+              "lon": 14.5858111
+            }
+          ],
+          [
+            {
+              "name": "LUKAG",
+              "lat": 55.0728278,
+              "lon": 14.3805444
+            },
+            {
+              "name": "MOQAQ",
+              "lat": 55.1342917,
+              "lon": 14.4768
+            },
+            {
+              "name": "POWQU",
+              "lat": 55.106925,
+              "lon": 14.5858111
+            }
+          ]
+        ]
+      },
+      {
+        "title": "08. EKRN RNP RWY 11 - 3",
+        "name": "EK_AD_2_EKRN_RNP_RWY_11_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dv05yu1at0q/EK_AD_2_EKRN_RNP_RWY_11_3_en.pdf",
+        "effective": "2023-01-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "09. EKRN VOR RWY 11",
+        "name": "EK_AD_2_EKRN_VOR_RWY_11_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/2bb5geq4ky4/EK_AD_2_EKRN_VOR_RWY_11_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "MOQAQ or VOR ROE",
+        "startAlt": 2000
+      },
+      {
+        "title": "10. EKRN ILS RWY 29",
+        "name": "EK_AD_2_EKRN_ILS_RWY_29_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rak1cwpcsgl/EK_AD_2_EKRN_ILS_RWY_29_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "ULRED or L FAU",
+        "startAlt": 2000,
+        "ils": {
+          "frequency": "110.30",
+          "identifier": "IRE",
+          "course": "287"
+        }
+      },
+      {
+        "title": "11. EKRN RNP RWY 29 - 1",
+        "name": "EK_AD_2_EKRN_RNP_RWY_29_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/orzlnnfmjct/EK_AD_2_EKRN_RNP_RWY_29_1_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "12. EKRN RNP RWY 29 - 2",
+        "name": "EK_AD_2_EKRN_RNP_RWY_29_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/41d2dykjez4/EK_AD_2_EKRN_RNP_RWY_29_2_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ASBAX",
+            "lat": 55.0496972,
+            "lon": 15.1492361,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "INVIR",
+            "lat": 54.9628083,
+            "lon": 15.1542917,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "GOTOG",
+            "lat": 54.9068583,
+            "lon": 15.0386833,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "ALDEQ",
+            "lat": 54.9899611,
+            "lon": 15.0495556,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "RN29F",
+          "lat": 55.0194389,
+          "lon": 14.9329889,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ASBAX",
+              "lat": 55.0496972,
+              "lon": 15.1492361
+            },
+            {
+              "name": "ALDEQ",
+              "lat": 54.9899611,
+              "lon": 15.0495556
+            },
+            {
+              "name": "RN29F",
+              "lat": 55.0194389,
+              "lon": 14.9329889
+            }
+          ],
+          [
+            {
+              "name": "INVIR",
+              "lat": 54.9628083,
+              "lon": 15.1542917
+            },
+            {
+              "name": "ALDEQ",
+              "lat": 54.9899611,
+              "lon": 15.0495556
+            },
+            {
+              "name": "RN29F",
+              "lat": 55.0194389,
+              "lon": 14.9329889
+            }
+          ],
+          [
+            {
+              "name": "GOTOG",
+              "lat": 54.9068583,
+              "lon": 15.0386833
+            },
+            {
+              "name": "ALDEQ",
+              "lat": 54.9899611,
+              "lon": 15.0495556
+            },
+            {
+              "name": "RN29F",
+              "lat": 55.0194389,
+              "lon": 14.9329889
+            }
+          ]
+        ]
+      },
+      {
+        "title": "13. EKRN RNP RWY 29 - 3",
+        "name": "EK_AD_2_EKRN_RNP_RWY_29_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/1cgvbn1a45h/EK_AD_2_EKRN_RNP_RWY_29_3_en.pdf",
+        "effective": "2023-01-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "14. EKRN VOR RWY 29",
+        "name": "EK_AD_2_EKRN_VOR_RWY_29_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/0z2t21tvzld/EK_AD_2_EKRN_VOR_RWY_29_en.pdf",
+        "effective": "2026-07-09T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "L FAU",
+        "startAlt": 2000
+      }
+    ],
+    "EKSP": [
+      {
+        "title": "01. EKSP Text",
+        "name": "EK_AD_2_EKSP_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rp1dlrcn2db/EK_AD_2_EKSP_en.pdf",
+        "effective": "2026-10-29T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKSP ADC",
+        "name": "EK_AD_2_EKSP_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/1r3zwst0zwj/EK_AD_2_EKSP_ADC_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKSP ILS RWY 10L (ACFT CAT A/B)",
+        "name": "EK_AD_2_EKSP_ILS_RWY_10_L_ACFT_CAT_A_B_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jhycvigqo5c/EK_AD_2_EKSP_ILS_RWY_10_L_ACFT_CAT_A_B_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "TISET or L VO",
+        "startAlt": 2000,
+        "ils": {
+          "frequency": "109.35",
+          "identifier": "ISPA",
+          "course": "101"
+        }
+      },
+      {
+        "title": "04. EKSP ILS RWY 10L (ACFT CAT C/D)",
+        "name": "EK_AD_2_EKSP_ILS_RWY_10_L_ACFT_CAT_C_D_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mbitaajseug/EK_AD_2_EKSP_ILS_RWY_10_L_ACFT_CAT_C_D_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "TISET or L VO",
+        "startAlt": 2000,
+        "ils": {
+          "frequency": "109.35",
+          "identifier": "ISPA",
+          "course": "101"
+        }
+      },
+      {
+        "title": "05. EKSP ILS RWY 28R (ACFT CAT A/B)",
+        "name": "EK_AD_2_EKSP_ILS_RWY_28_R_ACFT_CAT_A_B_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/p03r3yu5hq3/EK_AD_2_EKSP_ILS_RWY_28_R_ACFT_CAT_A_B_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "DINUT or L VO",
+        "startAlt": 2200,
+        "ils": {
+          "frequency": "109.35",
+          "identifier": "SRY",
+          "course": "281"
+        }
+      },
+      {
+        "title": "06. EKSP ILS RWY 28R (ACFT CAT C/D)",
+        "name": "EK_AD_2_EKSP_ILS_RWY_28_R_ACFT_CAT_C_D_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ibkirjoc3wq/EK_AD_2_EKSP_ILS_RWY_28_R_ACFT_CAT_C_D_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "startNote": "DINUT or L VO",
+        "startAlt": 2200,
+        "ils": {
+          "frequency": "109.35",
+          "identifier": "SRY",
+          "course": "281"
+        }
+      },
+      {
+        "title": "07. EKSP Glider Areas in TMA/CTR",
+        "name": "EK_AD_2_EKSP_GLIDER_AREAS_IN_TMA_CTR_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/azf4a245smx/EK_AD_2_EKSP_GLIDER_AREAS_IN_TMA_CTR_en.pdf",
+        "effective": "2026-02-19T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ],
+    "EKOD": [
+      {
+        "title": "01. EKOD Text",
+        "name": "EK_AD_2_EKOD_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/jbbiu33bkrg/EK_AD_2_EKOD_en.pdf",
+        "effective": "2025-10-30T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKOD ADC",
+        "name": "EK_AD_2_EKOD_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dzi3djwzgbr/EK_AD_2_EKOD_ADC_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKOD APDC",
+        "name": "EK_AD_2_EKOD_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rj0vv4wu5xn/EK_AD_2_EKOD_APDC_en.pdf",
+        "effective": "2024-06-13T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKOD AOC - A 06",
+        "name": "EK_AD_2_EKOD_AOC_A_06_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/e50xxxtaeqv/EK_AD_2_EKOD_AOC_A_06_en.pdf",
+        "effective": "2020-09-10T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKOD AOC - A 24",
+        "name": "EK_AD_2_EKOD_AOC_A_24_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/g4pgfhrovag/EK_AD_2_EKOD_AOC_A_24_en.pdf",
+        "effective": "2020-09-10T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKOD RNP RWY 06 - 1",
+        "name": "EK_AD_2_EKOD_RNP_RWY_06_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/li13qji4nc4/EK_AD_2_EKOD_RNP_RWY_06_1_en.pdf",
+        "effective": "2024-06-13T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKOD RNP RWY 06 - 2",
+        "name": "EK_AD_2_EKOD_RNP_RWY_06_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/fozbntsas1p/EK_AD_2_EKOD_RNP_RWY_06_2_en.pdf",
+        "effective": "2023-03-23T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ABEMO",
+            "lat": 55.4586194,
+            "lon": 9.987225,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "BASBA",
+            "lat": 55.315225,
+            "lon": 10.1353556,
+            "alt": 2200
+          },
+          {
+            "role": "IAF",
+            "name": "LAVBA",
+            "lat": 55.3447167,
+            "lon": 9.9356111,
+            "alt": 2300
+          },
+          {
+            "role": "IF",
+            "name": "OD062",
+            "lat": 55.3869444,
+            "lon": 10.061425,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "OD061",
+          "lat": 55.4206333,
+          "lon": 10.1622694,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ABEMO",
+              "lat": 55.4586194,
+              "lon": 9.987225
+            },
+            {
+              "name": "OD062",
+              "lat": 55.3869444,
+              "lon": 10.061425
+            }
+          ],
+          [
+            {
+              "name": "BASBA",
+              "lat": 55.315225,
+              "lon": 10.1353556
+            },
+            {
+              "name": "OD062",
+              "lat": 55.3869444,
+              "lon": 10.061425
+            }
+          ],
+          [
+            {
+              "name": "LAVBA",
+              "lat": 55.3447167,
+              "lon": 9.9356111
+            },
+            {
+              "name": "OD062",
+              "lat": 55.3869444,
+              "lon": 10.061425
+            },
+            {
+              "name": "OD061",
+              "lat": 55.4206333,
+              "lon": 10.1622694
+            }
+          ]
+        ]
+      },
+      {
+        "title": "08. EKOD ILS or LOC RWY 24 - 1 (CAT I)",
+        "name": "EK_AD_2_EKOD_ILS_OR_LOC_RWY_24_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/4yp400o22py/EK_AD_2_EKOD_ILS_OR_LOC_RWY_24_1_en.pdf",
+        "effective": "2025-08-07T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "108.35",
+          "identifier": "OD",
+          "course": "236"
+        }
+      },
+      {
+        "title": "09. EKOD ILS or LOC RWY 24 - 2 (CAT I)",
+        "name": "EK_AD_2_EKOD_ILS_OR_LOC_RWY_24_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/i55hchovvyq/EK_AD_2_EKOD_ILS_OR_LOC_RWY_24_2_en.pdf",
+        "effective": "2024-02-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ESIRU",
+            "lat": 55.6450472,
+            "lon": 10.5680111,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "RAVSI",
+            "lat": 55.6046889,
+            "lon": 10.7208083,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "TUNRU",
+            "lat": 55.50965,
+            "lon": 10.7059028,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "OD242",
+            "lat": 55.5631444,
+            "lon": 10.5935972,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "OD24F",
+          "lat": 55.5288444,
+          "lon": 10.4890778,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "ESIRU",
+              "lat": 55.6450472,
+              "lon": 10.5680111
+            },
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            }
+          ],
+          [
+            {
+              "name": "RAVSI",
+              "lat": 55.6046889,
+              "lon": 10.7208083
+            },
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            }
+          ],
+          [
+            {
+              "name": "TUNRU",
+              "lat": 55.50965,
+              "lon": 10.7059028
+            },
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            }
+          ],
+          [
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            },
+            {
+              "name": "OD24F",
+              "lat": 55.5288444,
+              "lon": 10.4890778
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "108.35",
+          "identifier": "OD",
+          "course": "236"
+        }
+      },
+      {
+        "title": "10. EKOD RNP RWY 24 - 1",
+        "name": "EK_AD_2_EKOD_RNP_RWY_24_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/hccb4dzk2lr/EK_AD_2_EKOD_RNP_RWY_24_1_en.pdf",
+        "effective": "2024-06-13T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "11. EKOD RNP RWY 24 - 2",
+        "name": "EK_AD_2_EKOD_RNP_RWY_24_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sup1b1iyaxv/EK_AD_2_EKOD_RNP_RWY_24_2_en.pdf",
+        "effective": "2023-03-23T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "ESIRU",
+            "lat": 55.6450472,
+            "lon": 10.5680111,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "RAVSI",
+            "lat": 55.6046889,
+            "lon": 10.7208083,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "TUNRU",
+            "lat": 55.50965,
+            "lon": 10.7059028,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "OD242",
+            "lat": 55.5631444,
+            "lon": 10.5935972,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "OD241",
+          "lat": 55.5298139,
+          "lon": 10.4920222,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "TUNRU",
+              "lat": 55.50965,
+              "lon": 10.7059028
+            },
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            }
+          ],
+          [
+            {
+              "name": "RAVSI",
+              "lat": 55.6046889,
+              "lon": 10.7208083
+            },
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            }
+          ],
+          [
+            {
+              "name": "ESIRU",
+              "lat": 55.6450472,
+              "lon": 10.5680111
+            },
+            {
+              "name": "OD242",
+              "lat": 55.5631444,
+              "lon": 10.5935972
+            },
+            {
+              "name": "OD241",
+              "lat": 55.5298139,
+              "lon": 10.4920222
+            }
+          ]
+        ]
+      }
+    ],
+    "EKEB": [
+      {
+        "title": "01. EKEB Text",
+        "name": "EK_AD_2_EKEB_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/2eauughuos3/EK_AD_2_EKEB_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKEB ADC",
+        "name": "EK_AD_2_EKEB_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/cb3r1i5tbd0/EK_AD_2_EKEB_ADC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKEB APDC",
+        "name": "EK_AD_2_EKEB_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/0lh1p0xapc2/EK_AD_2_EKEB_APDC_en.pdf",
+        "effective": "2023-11-02T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKEB HELC",
+        "name": "EK_AD_2_EKEB_HELC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dhe0azy0jpp/EK_AD_2_EKEB_HELC_en.pdf",
+        "effective": "2023-11-02T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKEB AOC-A 08",
+        "name": "EK_AD_2_EKEB_AOC_A_08_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3o4m5ft5g54/EK_AD_2_EKEB_AOC_A_08_en.pdf",
+        "effective": "2023-08-10T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "06. EKEB AOC-A 26",
+        "name": "EK_AD_2_EKEB_AOC_A_26_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/sbkermhrric/EK_AD_2_EKEB_AOC_A_26_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "08. EKEB HEL SID RNP RWY 08 - 1",
+        "name": "EK_AD_2_EKEB_HEL_SID_RNP_RWY_08_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/4rv12uekin2/EK_AD_2_EKEB_HEL_SID_RNP_RWY_08_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "09. EKEB HEL SID RNP RWY 08 - 2",
+        "name": "EK_AD_2_EKEB_HEL_SID_RNP_RWY_08_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/imtovhsbdnr/EK_AD_2_EKEB_HEL_SID_RNP_RWY_08_2_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "10. EKEB HEL SID RNP RWY 26 - 1",
+        "name": "EK_AD_2_EKEB_HEL_SID_RNP_RWY_26_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/orcatovt0f2/EK_AD_2_EKEB_HEL_SID_RNP_RWY_26_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "11. EKEB HEL SID RNP RWY 26 - 2",
+        "name": "EK_AD_2_EKEB_HEL_SID_RNP_RWY_26_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/oxblisqdxua/EK_AD_2_EKEB_HEL_SID_RNP_RWY_26_2_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "12. EKHR RNP 267 - 1",
+        "name": "EK_AD_2_EKEB_EKHR_RNP_267_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/dg2m0lcl5nv/EK_AD_2_EKEB_EKHR_RNP_267_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "13. EKHR RNP 267 - 2",
+        "name": "EK_AD_2_EKEB_EKHR_RNP_267_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/rw5ffb50yk3/EK_AD_2_EKEB_EKHR_RNP_267_2_en.pdf",
+        "effective": "2023-06-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "14. EKHN RNP 317 - 1",
+        "name": "EK_AD_2_EKEB_EKHN_RNP_317_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/f2usylxrirj/EK_AD_2_EKEB_EKHN_RNP_317_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "15. EKHN RNP 317 - 2",
+        "name": "EK_AD_2_EKEB_EKHN_RNP_317_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/qxcjneyhi1y/EK_AD_2_EKEB_EKHN_RNP_317_2_en.pdf",
+        "effective": "2023-06-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "16. EKEB ILS or LOC Z RWY 08 - 1",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_08_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/b3lwkwtf0kr/EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_08_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.10",
+          "identifier": "OO",
+          "course": "077"
+        }
+      },
+      {
+        "title": "17. EKEB ILS or LOC Z RWY 08 - 2",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_08_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/v21mf0fljux/EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_08_2_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "TOMMO",
+            "lat": 55.4599611,
+            "lon": 8.1116306,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "DIGOV",
+            "lat": 55.4114444,
+            "lon": 8.2732306,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "OBOSI",
+            "lat": 55.5749306,
+            "lon": 8.2185222,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "BANLU",
+            "lat": 55.4931917,
+            "lon": 8.2459361,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "EB08F",
+          "lat": 55.5061417,
+          "lon": 8.3666028,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "DIGOV",
+              "lat": 55.4114444,
+              "lon": 8.2732306
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "TOMMO",
+              "lat": 55.4599611,
+              "lon": 8.1116306
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "OBOSI",
+              "lat": 55.5749306,
+              "lon": 8.2185222
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            },
+            {
+              "name": "EB08F",
+              "lat": 55.5061417,
+              "lon": 8.3666028
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.10",
+          "identifier": "OO",
+          "course": "077"
+        }
+      },
+      {
+        "title": "18. EKEB ILS or LOC Y RWY 08 - 1",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_08_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/35xgozx0ged/EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_08_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "109.10",
+          "identifier": "OO",
+          "course": "077"
+        }
+      },
+      {
+        "title": "19. EKEB ILS or LOC Y RWY 08 - 2",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_08_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/zkjzpl04qr0/EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_08_2_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "TOMMO",
+            "lat": 55.4599611,
+            "lon": 8.1116306,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "DIGOV",
+            "lat": 55.4114444,
+            "lon": 8.2732306,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "OBOSI",
+            "lat": 55.5749306,
+            "lon": 8.2185222,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "BANLU",
+            "lat": 55.4931917,
+            "lon": 8.2459361,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "EB08F",
+          "lat": 55.5061417,
+          "lon": 8.3666028,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "DIGOV",
+              "lat": 55.4114444,
+              "lon": 8.2732306
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "TOMMO",
+              "lat": 55.4599611,
+              "lon": 8.1116306
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "OBOSI",
+              "lat": 55.5749306,
+              "lon": 8.2185222
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            },
+            {
+              "name": "EB08F",
+              "lat": 55.5061417,
+              "lon": 8.3666028
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "109.10",
+          "identifier": "OO",
+          "course": "077"
+        }
+      },
+      {
+        "title": "20. EKEB RNP RWY 08 - 1",
+        "name": "EK_AD_2_EKEB_RNP_RWY_08_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ar22htqdgdn/EK_AD_2_EKEB_RNP_RWY_08_1_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "21. EKEB RNP RWY 08 - 2",
+        "name": "EK_AD_2_EKEB_RNP_RWY_08_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/t5epf0wfrfz/EK_AD_2_EKEB_RNP_RWY_08_2_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "DIGOV",
+            "lat": 55.4114444,
+            "lon": 8.2732306,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "TOMMO",
+            "lat": 55.4599611,
+            "lon": 8.1116306,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "OBOSI",
+            "lat": 55.5749306,
+            "lon": 8.2185222,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "BANLU",
+            "lat": 55.4931917,
+            "lon": 8.2459361,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "EB081",
+          "lat": 55.5058639,
+          "lon": 8.3639889,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "DIGOV",
+              "lat": 55.4114444,
+              "lon": 8.2732306
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "TOMMO",
+              "lat": 55.4599611,
+              "lon": 8.1116306
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "OBOSI",
+              "lat": 55.5749306,
+              "lon": 8.2185222
+            },
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            }
+          ],
+          [
+            {
+              "name": "BANLU",
+              "lat": 55.4931917,
+              "lon": 8.2459361
+            },
+            {
+              "name": "EB081",
+              "lat": 55.5058639,
+              "lon": 8.3639889
+            }
+          ]
+        ]
+      },
+      {
+        "title": "22. EKEB RNP RWY 08 - 3",
+        "name": "EK_AD_2_EKEB_RNP_RWY_08_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/z21oykhcopd/EK_AD_2_EKEB_RNP_RWY_08_3_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "23. EKEB ILS or LOC Z RWY 26 - 1",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_26_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wc3dbrawnlr/EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_26_1_en.pdf",
+        "effective": "2025-08-07T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "110.15",
+          "identifier": "ES",
+          "course": "257"
+        }
+      },
+      {
+        "title": "24. EKEB ILS or LOC Z RWY 26 - 2",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_26_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ormwbn0ulo3/EK_AD_2_EKEB_ILS_or_LOC_Z_RWY_26_2_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "TITBA",
+            "lat": 55.6396806,
+            "lon": 8.8340889,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "HUCXA",
+            "lat": 55.5702028,
+            "lon": 9.0764639,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "UTURO",
+            "lat": 55.4859056,
+            "lon": 8.9340889,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "EB262",
+            "lat": 55.5578028,
+            "lon": 8.8602667,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "EB26F",
+          "lat": 55.5453361,
+          "lon": 8.7392444,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "TITBA",
+              "lat": 55.6396806,
+              "lon": 8.8340889
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "HUCXA",
+              "lat": 55.5702028,
+              "lon": 9.0764639
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "UTURO",
+              "lat": 55.4859056,
+              "lon": 8.9340889
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            },
+            {
+              "name": "EB26F",
+              "lat": 55.5453361,
+              "lon": 8.7392444
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "110.15",
+          "identifier": "ES",
+          "course": "257"
+        }
+      },
+      {
+        "title": "25. EKEB ILS or LOC Y RWY 26 - 1",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_26_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/iur0whvt3f5/EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_26_1_en.pdf",
+        "effective": "2025-08-07T00:00:00.000Z",
+        "withdrawn": null,
+        "ils": {
+          "frequency": "110.15",
+          "identifier": "ES",
+          "course": "257"
+        }
+      },
+      {
+        "title": "26. EKEB ILS or LOC Y RWY 26 - 2",
+        "name": "EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_26_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/yqfta0nlzb2/EK_AD_2_EKEB_ILS_or_LOC_Y_RWY_26_2_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "TITBA",
+            "lat": 55.6396806,
+            "lon": 8.8340889,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "HUCXA",
+            "lat": 55.5702028,
+            "lon": 9.0764639,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "UTURO",
+            "lat": 55.4859056,
+            "lon": 8.9340889,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "EB262",
+            "lat": 55.5578028,
+            "lon": 8.8602667,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "EB26F",
+          "lat": 55.5453361,
+          "lon": 8.7392444,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "TITBA",
+              "lat": 55.6396806,
+              "lon": 8.8340889
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "HUCXA",
+              "lat": 55.5702028,
+              "lon": 9.0764639
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "UTURO",
+              "lat": 55.4859056,
+              "lon": 8.9340889
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            },
+            {
+              "name": "EB26F",
+              "lat": 55.5453361,
+              "lon": 8.7392444
+            }
+          ]
+        ],
+        "ils": {
+          "frequency": "110.15",
+          "identifier": "ES",
+          "course": "257"
+        }
+      },
+      {
+        "title": "27. EKEB RNP RWY 26 - 1",
+        "name": "EK_AD_2_EKEB_RNP_RWY_26_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/q2xjeyeemrl/EK_AD_2_EKEB_RNP_RWY_26_1_en.pdf",
+        "effective": "2025-08-07T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "28. EKEB RNP RWY 26 - 2",
+        "name": "EK_AD_2_EKEB_RNP_RWY_26_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/y4mj311tx3j/EK_AD_2_EKEB_RNP_RWY_26_2_en.pdf",
+        "effective": "2025-05-15T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "TITBA",
+            "lat": 55.6396806,
+            "lon": 8.8340889,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "HUCXA",
+            "lat": 55.5702028,
+            "lon": 9.0764639,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "UTURO",
+            "lat": 55.4859056,
+            "lon": 8.9340889,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "EB262",
+            "lat": 55.5578028,
+            "lon": 8.8602667,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "EB261",
+          "lat": 55.5456111,
+          "lon": 8.7418972,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "TITBA",
+              "lat": 55.6396806,
+              "lon": 8.8340889
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "HUCXA",
+              "lat": 55.5702028,
+              "lon": 9.0764639
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "UTURO",
+              "lat": 55.4859056,
+              "lon": 8.9340889
+            },
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            }
+          ],
+          [
+            {
+              "name": "EB262",
+              "lat": 55.5578028,
+              "lon": 8.8602667
+            },
+            {
+              "name": "EB261",
+              "lat": 55.5456111,
+              "lon": 8.7418972
+            }
+          ]
+        ]
+      },
+      {
+        "title": "29. EKEB RNP RWY 26 - 3",
+        "name": "EK_AD_2_EKEB_RNP_RWY_26_3_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ni4pzit2uqr/EK_AD_2_EKEB_RNP_RWY_26_3_en.pdf",
+        "effective": "2025-03-20T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "30. EKEB HEL VFR ARR 08/DEP 26",
+        "name": "EK_AD_2_EKEB_HEL_VFR_ARR_08_DEP_26_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/0t4hakz3drc/EK_AD_2_EKEB_HEL_VFR_ARR_08_DEP_26_en.pdf",
+        "effective": "2025-06-12T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "31. EKEB HEL VFR ARR 26/DEP 08",
+        "name": "EK_AD_2_EKEB_HEL_VFR_ARR_26_DEP_08_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ate1x15caq5/EK_AD_2_EKEB_HEL_VFR_ARR_26_DEP_08_en.pdf",
+        "effective": "2025-06-12T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ],
+    "EKKA": [
+      {
+        "title": "01. EKKA Text",
+        "name": "EK_AD_2_EKKA_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/wt2rvufxarr/EK_AD_2_EKKA_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "02. EKKA ADC",
+        "name": "EK_AD_2_EKKA_ADC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/gddzfagfkxt/EK_AD_2_EKKA_ADC_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "03. EKKA APDC",
+        "name": "EK_AD_2_EKKA_APDC_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/mp5bipopcdg/EK_AD_2_EKKA_APDC_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "04. EKKA PATC 27L",
+        "name": "EK_AD_2_EKKA_PATC_27_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/b5or1yohpfs/EK_AD_2_EKKA_PATC_27_L_en.pdf",
+        "effective": "2019-09-12T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "05. EKKA ILS or LOC RWY 09R",
+        "name": "EK_AD_2_EKKA_ILS_or_LOC_RWY_09_R_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/vmlcatkgyue/EK_AD_2_EKKA_ILS_or_LOC_RWY_09_R_en.pdf",
+        "effective": "2026-06-11T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "BAMRU",
+            "lat": 56.3722806,
+            "lon": 8.7047333,
+            "alt": 2200
+          },
+          {
+            "role": "IAF",
+            "name": "EBISO",
+            "lat": 56.2159444,
+            "lon": 8.7096389,
+            "alt": 2200
+          },
+          {
+            "role": "IAF/IF",
+            "name": "REVBO",
+            "lat": 56.2952278,
+            "lon": 8.75825,
+            "alt": 2200
+          }
+        ],
+        "ils": {
+          "frequency": "108.30",
+          "identifier": "KAP",
+          "course": "085"
+        }
+      },
+      {
+        "title": "06. EKKA RNP RWY 09R - 1",
+        "name": "EK_AD_2_EKKA_RNP_RWY_09_R_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/bwobnk5olrk/EK_AD_2_EKKA_RNP_RWY_09_R_1_en.pdf",
+        "effective": "2026-06-11T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "07. EKKA RNP RWY 09R - 2",
+        "name": "EK_AD_2_EKKA_RNP_RWY_09_R_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/3rypbdij00i/EK_AD_2_EKKA_RNP_RWY_09_R_2_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "EBISO",
+            "lat": 56.2159444,
+            "lon": 8.7096389,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "BAMRU",
+            "lat": 56.3722806,
+            "lon": 8.7047333,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "REVBO",
+            "lat": 56.2952278,
+            "lon": 8.75825,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "KA099",
+          "lat": 56.2961333,
+          "lon": 8.9078,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "EBISO",
+              "lat": 56.2159444,
+              "lon": 8.7096389
+            },
+            {
+              "name": "REVBO",
+              "lat": 56.2952278,
+              "lon": 8.75825
+            }
+          ],
+          [
+            {
+              "name": "BAMRU",
+              "lat": 56.3722806,
+              "lon": 8.7047333
+            },
+            {
+              "name": "REVBO",
+              "lat": 56.2952278,
+              "lon": 8.75825
+            },
+            {
+              "name": "KA099",
+              "lat": 56.2961333,
+              "lon": 8.9078
+            }
+          ]
+        ]
+      },
+      {
+        "title": "08. EKKA ILS or LOC RWY 27L",
+        "name": "EK_AD_2_EKKA_ILS_or_LOC_RWY_27_L_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/g4de04g5odj/EK_AD_2_EKKA_ILS_or_LOC_RWY_27_L_en.pdf",
+        "effective": "2026-11-26T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "GIROG",
+            "lat": 56.3774472,
+            "lon": 9.5013222,
+            "alt": 2300
+          },
+          {
+            "role": "IAF",
+            "name": "LIRGO",
+            "lat": 56.2210944,
+            "lon": 9.5029806,
+            "alt": 2300
+          },
+          {
+            "role": "IAF/IF",
+            "name": "RIKSU",
+            "lat": 56.2997222,
+            "lon": 9.4506861,
+            "alt": 2300
+          }
+        ],
+        "ils": {
+          "frequency": "108.15",
+          "identifier": "KR",
+          "course": "265"
+        }
+      },
+      {
+        "title": "09. EKKA RNP RWY 27L - 1",
+        "name": "EK_AD_2_EKKA_RNP_RWY_27_L_1_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/lig0ecx4qxq/EK_AD_2_EKKA_RNP_RWY_27_L_1_en.pdf",
+        "effective": "2026-08-06T00:00:00.000Z",
+        "withdrawn": null
+      },
+      {
+        "title": "10. EKKA RNP RWY 27L - 2",
+        "name": "EK_AD_2_EKKA_RNP_RWY_27_L_2_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/ozmflyou2hr/EK_AD_2_EKKA_RNP_RWY_27_L_2_en.pdf",
+        "effective": "2026-01-22T00:00:00.000Z",
+        "withdrawn": null,
+        "starts": [
+          {
+            "role": "IAF",
+            "name": "LIRGO",
+            "lat": 56.2210944,
+            "lon": 9.5029806,
+            "alt": 2000
+          },
+          {
+            "role": "IAF",
+            "name": "GIROG",
+            "lat": 56.3774472,
+            "lon": 9.5013222,
+            "alt": 2000
+          },
+          {
+            "role": "IF",
+            "name": "RIKSU",
+            "lat": 56.2997222,
+            "lon": 9.4506861,
+            "alt": 2000
+          }
+        ],
+        "faf": {
+          "name": "KA279",
+          "lat": 56.2986278,
+          "lon": 9.2928389,
+          "alt": 2000
+        },
+        "legs": [
+          [
+            {
+              "name": "LIRGO",
+              "lat": 56.2210944,
+              "lon": 9.5029806
+            },
+            {
+              "name": "RIKSU",
+              "lat": 56.2997222,
+              "lon": 9.4506861
+            }
+          ],
+          [
+            {
+              "name": "GIROG",
+              "lat": 56.3774472,
+              "lon": 9.5013222
+            },
+            {
+              "name": "RIKSU",
+              "lat": 56.2997222,
+              "lon": 9.4506861
+            },
+            {
+              "name": "KA279",
+              "lat": 56.2986278,
+              "lon": 9.2928389
+            }
+          ]
+        ]
+      },
+      {
+        "title": "11. EKKA Glider Areas in TMA/CTR",
+        "name": "EK_AD_2_EKKA_GLIDER_AREAS_IN_TMA_CTR_en.pdf",
+        "url": "https://aim.naviair.dk/media/files/tguwqhu3j2w/EK_AD_2_EKKA_GLIDER_AREAS_IN_TMA_CTR_en.pdf",
+        "effective": "2026-08-06T00:00:00.000Z",
+        "withdrawn": null
+      }
+    ]
+  },
+  "startsRetrieved": "2026-12-28T12:39:04.569Z",
+  "ilsRetrieved": "2026-12-28T12:39:07.255Z"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ekdk-controller-pack",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/data.test.js",
+    "data": "node scripts/generate-data.mjs"
+  },
+  "devDependencies": {
+    "naviair-charts": "0.1.0",
+    "pdfjs-dist": "6.4.299"
+  }
+}

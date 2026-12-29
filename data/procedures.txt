@@ -1,0 +1,55 @@
+# Local procedures shipped with the EKDK Controller Pack.
+#
+# Start with the airport, then any runways and approach types an entry applies to:
+#   [EKCH]            whole airport
+#   [EKCH 22L 22R]    these runways
+#   [EKCH 22L ILS]    this approach only
+# Then one entry per line. A title before | is shown in bold:
+#   Title | The text below it
+# Your own file in this format, data/procedures.local.txt beside the loader, replaces this list.
+# An entry under VIS also fills in the VIS row of the panel with its title.
+
+[EKCH]
+Radio failure, arriving 22L or 22R | Hold at FL 80 (FL 100 at ERNOV). KASFI 5000 ft from 15 NM, 3000 ft after KASFI, then the IAF: ODLAQ from ERNOV, LUGAS and ROSBI, VOCXI from TIDVU and OLPIB.
+
+[EKCH 22L 22R]
+Land 22L, depart 22R | Parallel use is at ATC discretion.
+
+[EKCH 04L 04R]
+Land 04L, depart 04R | Parallel use is at ATC discretion.
+
+[EKCH 12 30]
+Not preferential | Use when 04/22 crosswind is over 15 kt, RWYCC is below 5 or weather is below minima.
+
+[EKCH 22L]
+Take-off from V1 or V2 | No turn before LEVDO, KAS 2.0.
+
+[EKCH 22R]
+No turn before RUBAT | KAS 2.0.
+
+[EKCH 12]
+Take-off from K3 | On instruction: props K2 or D, jets K2 or 12-X. No turn before SEZAC.
+
+[EKCH 30]
+Take-off from G1 | No turn before BAFIQ.
+
+[EKCH 04L 22L]
+2.5 NM on final inside 10 NM | Needs approach radar, good braking, turn-offs in sight and wake minima met.
+
+[EKCH 04R]
+Night take-off from B3 or B4 | Light and medium, when possible.
+
+[EKCH 04L 22R]
+Not normally for emergencies | AD 2.22, item 1.3.
+
+[EKCH 22L 22R 04L 04R 30 VIS]
+Jets 2500+, props 1500+ | Minimum over Greater Copenhagen within 15 NM of KAS.
+
+[EKCH 22L ILS]
+Missed approach | Straight ahead to 500 ft or 1.0 NM past OXS, whichever is later. Left, track 182°, 3000 ft.
+
+[EKCH 04L ILS]
+Missed approach | Straight ahead to 500 ft. Left, track 342°, 3000 ft.
+
+[EKCH 22R 04R 12 30 ILS]
+Missed approach | Straight ahead to 3000 ft.
